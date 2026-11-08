@@ -2204,10 +2204,10 @@ html,body{background:#041416 !important}
    <h2>اختر التصميم</h2>
    <p class="panel-note" id="designHint">تطوير فاخر للنموذج المرجعي: إطار ذهبي، شريط الإعلان، وحرم الجامعة مع الكتب.</p>
    <div class="designs" role="radiogroup" aria-label="تصاميم الإعلان">
-    <button class="design-card" data-design="4" type="button" role="radio" aria-checked="false"><span class="mini mini-4"><i></i><i></i><i></i></span><strong>الحرم</strong><span>صورة الجامعة</span></button>
+    <button class="design-card is-on" data-design="1" type="button" role="radio" aria-checked="true"><span class="mini mini-1"><i></i><i></i><i></i></span><strong>الديوان</strong><span>النسخة الملكية</span></button>
     <button class="design-card" data-design="3" type="button" role="radio" aria-checked="false"><span class="mini mini-3"><i></i><i></i><i></i></span><strong>الرخام</strong><span>ليل ذهبي</span></button>
     <button class="design-card" data-design="2" type="button" role="radio" aria-checked="false"><span class="mini mini-2"><i></i><i></i><i></i></span><strong>الوثيقة</strong><span>خطاب العميد</span></button>
-    <button class="design-card is-on" data-design="1" type="button" role="radio" aria-checked="true"><span class="mini mini-1"><i></i><i></i><i></i></span><strong>الديوان</strong><span>النسخة الملكية</span></button>
+    <button class="design-card" data-design="4" type="button" role="radio" aria-checked="false"><span class="mini mini-4"><i></i><i></i><i></i></span><strong>الحرم</strong><span>صورة الجامعة</span></button>
     <button class="design-card" data-design="5" type="button" role="radio" aria-checked="false"><span class="mini mini-5"><i></i><i></i><i></i></span><strong>الختم</strong><span>قرار أكاديمي</span></button>
    </div>
   </section>
@@ -3525,7 +3525,7 @@ const FORMATS={sq:{w:1200,h:1200,k:1.3,kmax:2.2,s:2,name:'مربع',maxw:760}};
 const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 function booksSrc(){return curFmt.w===1500?ASSETS.books:BLANK}
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
-const sampleDraft={format:'sq',design:4,title:'امتحان أعمال السنة',examType:'quiz1',customExam:'',subject:'مبادئ إدارة الأعمال',level:'1',customLevel:'',section:'ar',customSection:'',system:'credit',customSystem:'',bis:false,day:'الأربعاء',date:'2026-11-11',showDate:true,showTime:true,hour:'9',minute:'00',period:'am',professor:'أ.د. شوقي الصباغ',gender:'male'};
+const sampleDraft={format:'sq',design:1,title:'امتحان أعمال السنة',examType:'quiz1',customExam:'',subject:'مبادئ إدارة الأعمال',level:'1',customLevel:'',section:'ar',customSection:'',system:'credit',customSystem:'',bis:false,day:'الأربعاء',date:'2026-11-11',showDate:true,showTime:true,hour:'9',minute:'00',period:'am',professor:'أ.د. شوقي الصباغ',gender:'male'};
 const emptyDraft={...sampleDraft,title:'',examType:'none',customExam:'',subject:'',level:'',customLevel:'',section:'',customSection:'',system:'',customSystem:'',bis:false,day:'',date:'',showDate:true,showTime:true,hour:'',minute:'00',period:'am',professor:''};
 let draft={...emptyDraft};
 let curFmt=FORMATS[draft.format];
@@ -3613,7 +3613,7 @@ document.getElementById('emptyBtn').addEventListener('click',()=>{draft={...empt
 function setScale(){const w=stage.clientWidth;stageScale.style.transform=`scale(${w/FORMATS[draft.format].w})`}
 if('ResizeObserver' in window)new ResizeObserver(setScale).observe(stage);else window.addEventListener('resize',setScale);
 setScale();
-const DNUM={4:1,3:2,2:3,1:4,5:5};
+const DNUM={1:1,3:2,2:3,4:4,5:5};
 function fileName(ext,key,design){const base=(draft.subject||draft.title||'إعلان-امتحان').trim().replace(/\s+/g,'-').slice(0,48);const d=design||draft.design;return `إعلان-${base}-تصميم-${DNUM[d]}-${DESIGN_INFO[d].name}.${ext}`}
 /* ===== التصدير =====
    المبدأ: الصورة المصدّرة تتبني من نفس عنصر المعاينة اللي قدامك (مش من نسخة مخفية تتحسب من الصفر)،
@@ -3699,7 +3699,7 @@ async function exportPoster(kind,key,quiet,design){
 async function exportAll(){
  const btns=[document.getElementById('downloadPng'),document.getElementById('downloadJpg'),document.getElementById('downloadAll')];btns.forEach(b=>b.disabled=true);
  statusEl.classList.remove('error');let ok=0;
- try{for(const d of [4,3,2,1,5]){statusEl.textContent=`جارٍ تجهيز التصميم ${DNUM[d]} من 5 (${DESIGN_INFO[d].name})…`;if(await exportPoster('png','sq',true,d))ok++;await new Promise(r=>setTimeout(r,900))}}
+ try{for(const d of [1,3,2,4,5]){statusEl.textContent=`جارٍ تجهيز التصميم ${DNUM[d]} من 5 (${DESIGN_INFO[d].name})…`;if(await exportPoster('png','sq',true,d))ok++;await new Promise(r=>setTimeout(r,900))}}
  finally{btns.forEach(b=>b.disabled=false)}
  if(ok===5)statusEl.textContent='تم تنزيل كل التصميمات الخمسة (2400 × 2400).';else{statusEl.textContent=`تم تنزيل ${ok} من 5 تصميمات. جرّب مرة أخرى للباقي.`;statusEl.classList.add('error')}
 }
