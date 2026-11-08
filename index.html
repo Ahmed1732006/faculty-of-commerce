@@ -2007,6 +2007,7 @@ button{cursor:pointer}
 <style data-v5>
 .poster [class$="-meta"] .meta-chip.lv3{background:linear-gradient(180deg,#f8dc82,#cf9d2e) !important;color:#10233f !important;text-shadow:none;border-color:#fff2c9 !important;position:relative;overflow:visible}
 .poster [class$="-meta"] .meta-chip.lv4{background:linear-gradient(180deg,#a855f7,#6b21a8) !important}
+.poster [class$="-meta"] .meta-chip.lv3b{background:linear-gradient(180deg,#2fb774,#14804c) !important;color:#fff !important;border-color:#bff0d3 !important}
 .poster .meta-chip .crown{position:absolute;display:block;width:1.9em;height:1.3em;top:-1.12em;left:calc(50% - .95em)}
 .poster [class$="-meta"]:has(.lv3){padding-top:.95em !important}
 </style>
@@ -3831,12 +3832,13 @@ writeForm();renderPoster();
 
   /* شرائح المستوى/الشعبة/النظام: بتتوزع على صفوف بالقياس الفعلي (مش بالتفاف المتصفح) */
   function chips(root){
+    var goldL3=draft.level==='3'&&draft.section==='ar'&&draft.system==='credit'&&!draft.bis;
     root.querySelectorAll('[class$="-meta"]').forEach(function(el){
       if(el.dataset.chips)return;
       var parts=el.textContent.split('\u00b7').map(function(s){return s.trim()}).filter(Boolean);
       if(!parts.length)return;
       el.dataset.chips='1';
-      el.innerHTML=parts.map(function(p){return '<span class="meta-chip'+((draft.level&&draft.level!=='custom'&&p===levelLabel())?' lv lv'+draft.level:'')+'">'+esc(p)+((draft.level==='3'&&draft.level!=='custom'&&p===levelLabel())?'<svg class="crown" viewBox="0 0 64 44" aria-hidden="true" focusable="false"><path d="M6 36 L2 10 L18 22 L32 4 L46 22 L62 10 L58 36 Z" fill="#f6d46a" stroke="#8a5f0c" stroke-width="3" stroke-linejoin="round"/><rect x="6" y="36" width="52" height="6" rx="2.5" fill="#d9a63a" stroke="#8a5f0c" stroke-width="3"/><circle cx="32" cy="12" r="3.2" fill="#c8102e"/><circle cx="6" cy="14" r="2.6" fill="#c8102e"/><circle cx="58" cy="14" r="2.6" fill="#c8102e"/></svg>':'')+'</span>'}).join('');
+      el.innerHTML=parts.map(function(p){return '<span class="meta-chip'+((draft.level&&draft.level!=='custom'&&p===levelLabel())?' lv lv'+draft.level+((draft.level==='3'&&!goldL3)?'b':''):'')+'">'+esc(p)+((goldL3&&p===levelLabel())?'<svg class="crown" viewBox="0 0 64 44" aria-hidden="true" focusable="false"><path d="M6 36 L2 10 L18 22 L32 4 L46 22 L62 10 L58 36 Z" fill="#f6d46a" stroke="#8a5f0c" stroke-width="3" stroke-linejoin="round"/><rect x="6" y="36" width="52" height="6" rx="2.5" fill="#d9a63a" stroke="#8a5f0c" stroke-width="3"/><circle cx="32" cy="12" r="3.2" fill="#c8102e"/><circle cx="6" cy="14" r="2.6" fill="#c8102e"/><circle cx="58" cy="14" r="2.6" fill="#c8102e"/></svg>':'')+'</span>'}).join('');
       var par=el.parentElement;if(!par)return;
       var pcs=getComputedStyle(par);
       var avail=(par.clientWidth-parseFloat(pcs.paddingLeft)-parseFloat(pcs.paddingRight))*0.94;
