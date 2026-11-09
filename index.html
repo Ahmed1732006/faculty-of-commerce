@@ -3608,7 +3608,7 @@ const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICT
 function booksSrc(){return curFmt.w===1500?ASSETS.books:BLANK}
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
 const sampleDraft={format:'sq',design:1,title:'امتحان أعمال السنة',examType:'quiz1',customExam:'',subject:'مبادئ إدارة الأعمال',level:'1',customLevel:'',section:'ar',customSection:'',system:'credit',customSystem:'',bis:false,day:'الأربعاء',date:'2026-11-11',showDate:true,showTime:true,hour:'9',minute:'00',period:'am',professor:'أ.د. شوقي الصباغ',gender:'male',extraProfs:[]};
-const emptyDraft={...sampleDraft,title:'امتحان أعمال السنة',examType:'none',customExam:'',subject:'',level:'',customLevel:'',section:'',customSection:'',system:'',customSystem:'',bis:false,day:'',date:'',showDate:true,showTime:true,hour:'',minute:'00',period:'am',professor:''};
+const emptyDraft={...sampleDraft,title:'',examType:'none',customExam:'',subject:'',level:'',customLevel:'',section:'',customSection:'',system:'',customSystem:'',bis:false,day:'',date:'',showDate:true,showTime:true,hour:'',minute:'00',period:'am',professor:''};
 let draft={...emptyDraft};
 let curFmt=FORMATS[draft.format];
 const poster=document.getElementById('poster');
@@ -3695,7 +3695,7 @@ document.querySelectorAll('[data-gender]').forEach(b=>b.addEventListener('click'
 document.querySelectorAll('[data-format]').forEach(b=>b.addEventListener('click',()=>update({format:b.dataset.format})));
 document.querySelectorAll('[data-design]').forEach(b=>b.addEventListener('click',()=>update({design:Number(b.dataset.design)})));
 document.getElementById('sampleBtn').addEventListener('click',()=>{draft={...sampleDraft,format:draft.format,design:draft.design};writeForm();renderPoster();statusEl.textContent='تم تحميل المثال الجاهز.'});
-document.getElementById('emptyBtn').addEventListener('click',()=>{draft={...emptyDraft,design:draft.design};writeForm();renderPoster();statusEl.textContent='تم تجهيز إعلان فارغ. ابدأ بإدخال البيانات.'});
+document.getElementById('emptyBtn').addEventListener('click',()=>{draft={...emptyDraft,title:'',design:draft.design};writeForm();renderPoster();statusEl.textContent='تم تجهيز إعلان فارغ. ابدأ بإدخال البيانات.'});
 function setScale(){const w=stage.clientWidth;stageScale.style.transform=`scale(${w/FORMATS[draft.format].w})`}
 if('ResizeObserver' in window)new ResizeObserver(setScale).observe(stage);else window.addEventListener('resize',setScale);
 setScale();
