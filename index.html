@@ -2172,6 +2172,84 @@ html,body{background:#041416 !important}
 .studio .design-card:before{content:counter(dn);position:absolute;top:8px;right:8px;z-index:2;width:23px;height:23px;display:grid;place-items:center;border-radius:50%;background:rgba(4,20,22,.82);border:1px solid rgba(255,232,190,.4);color:#ffd77f;font-size:13px;font-weight:900;line-height:1}
 .studio .design-card.is-on:before{background:linear-gradient(135deg,#ffdb8a,#ff9a2e);color:#2a1700;border-color:#ffe3a0}
 </style>
+<style data-xprofs>
+.studio .xp-list{display:grid;gap:8px;margin-top:10px}
+.studio .xp-row{display:flex;align-items:center;gap:8px}
+.studio .xp-row .field{flex:1;margin:0;min-width:0}
+.studio .xp-tag{flex:none;min-width:62px;text-align:center;padding:9px 10px;border-radius:12px;font-size:13px;font-weight:800;background:rgba(224,189,112,.15);border:1px solid rgba(224,189,112,.45);color:#f3dca0}
+.studio .xp-del,.studio .xp-cancel{flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#ffb4b4;cursor:pointer;font-family:inherit}
+.studio .xp-del{width:38px;height:38px;font-size:19px;line-height:1}
+.studio .xp-cancel{height:38px;padding:0 14px;font-size:13px;font-weight:700;color:#dce6ef}
+.studio .xp-choose{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:10px}
+.studio .xp-choose .seg{flex:1;min-width:150px}
+.studio .xp-q{font-size:13px;font-weight:700;color:#d8ece7}
+.studio .xp-add{margin-top:10px;width:100%}
+.studio .xp-add[hidden],.studio .xp-choose[hidden]{display:none !important}
+</style>
+<style data-v5>.poster .d3-subject h2{text-align:center}</style>
+<style data-v6>
+/* الرخام (تصميم 2): تحسينات الشكل */
+.poster .d3-alert{align-self:center !important}
+.poster .d3-title{text-align:center}
+.poster .d3-title p{text-align:center}
+.poster .d3 .d3-title .exam-tag[class]{background:linear-gradient(180deg,#17386a,#0a1f40) !important;color:#f7e3ad !important;border:2px solid #f0d48a !important}
+.poster .d3-top{justify-content:center;gap:22px;background:linear-gradient(180deg,rgba(6,14,30,.58),rgba(6,14,30,0))}
+.poster .d3-top > div{text-align:center}
+.poster .d3-subject{background:linear-gradient(180deg,rgba(255,255,255,.5),rgba(255,255,255,0) 52%),linear-gradient(180deg,#fbeec4,#f1d48a 50%,#d6b05a) !important;box-shadow:0 10px 24px rgba(0,0,0,.28),inset 0 2px 0 rgba(255,255,255,.6),inset 0 -3px 0 rgba(150,105,25,.28) !important}
+.poster .d3-prof{background:rgba(6,14,30,.86) !important;border:2px solid rgba(240,212,138,.75) !important;border-radius:18px !important;padding:10px 18px !important;justify-content:center;box-shadow:0 7px 16px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.10) !important}
+.poster.fx .d3-copy{gap:calc(12px*var(--k))}
+</style>
+<style data-perf2>
+/* ===== v8: تخفيف الأداء =====
+   التعديلات دي على واجهة الموقع بس. الإعلان (.poster) وكود التصدير والتحميل ما اتلمسوش خالص. */
+
+/* 1) خلفية التوهج (aurora): كانت طبقة fixed أكبر من الشاشة بـ 30% وبتتحرك 22 ثانية loop طول الوقت،
+      فالمتصفح كان بيعيد تركيب طبقة ضخمة باستمرار. بقت ثابتة وبحجم الشاشة وفي نفس مكان التوهج تقريبًا. */
+.studio:before{
+  inset:0 !important;will-change:auto !important;animation:none !important;transform:none !important;
+  background:radial-gradient(52% 41.6% at 11% 17.5%,rgba(94,234,212,.10),transparent 70%),radial-gradient(46.8% 39% at 89% 76%,rgba(255,194,77,.09),transparent 70%) !important;
+}
+
+/* 2) النبضات المستمرة اللي بتحرّك box-shadow بتجبر المتصفح يعيد الرسم كل فريم للأبد.
+      بقت تنبض كام مرة وتقف (نفس الشكل والإحساس، من غير رسم لا نهائي). */
+.studio .design-card.is-on{animation-iteration-count:2 !important}
+.studio .notice .ni{animation-iteration-count:3 !important}
+.studio .notice:before{animation-iteration-count:2 !important}
+.studio .studio-top img{animation-iteration-count:3 !important}
+
+/* 2b) لمعة زرار "تحميل PNG" ونبضة نقطة الحالة: راجعين لوضعهم الأصلي (بيتكرروا بلا توقف)، لكن بطريقة رخيصة:
+       كل واحدة بتتحرك بـ transform وopacity بس على طبقة صغيرة لوحدها (GPU)، من غير ما المتصفح يعيد رسم أي حاجة. */
+#downloadPng:before{animation-iteration-count:infinite !important;will-change:transform}
+.studio .status{position:relative}
+.studio .status:before{animation:none !important;box-shadow:none !important;position:relative;z-index:1}
+.studio .status:after{content:"";position:absolute;inset-inline-start:14px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:#5eead4;opacity:0;pointer-events:none;will-change:transform,opacity;animation:dotRing 1.8s ease-out infinite}
+@keyframes dotRing{0%{transform:scale(1);opacity:.6}100%{transform:scale(3.2);opacity:0}}
+
+/* 3) توهج منطقة المعاينة كان بيحرّك box-shadow على الحاوية، يعني إعادة رسم الإعلان كله (آلاف العناصر) مع كل تعديل.
+      استبدلناه بحلقة بتتحرك بـ transform/opacity بس (على الـ GPU ومن غير ما تلمس رسم الإعلان). */
+.studio .stage-wrap{position:relative}
+.studio .stage-wrap.glow{animation:none !important}
+.studio .stage-wrap.glow:after{content:"";position:absolute;inset:0;border-radius:inherit;border:2px solid rgba(255,194,77,.75);pointer-events:none;animation:stageRing .7s ease-out}
+@keyframes stageRing{from{opacity:1;transform:scale(1)}to{opacity:0;transform:scale(1.04)}}
+
+/* 4) أنيميشن الدخول (opacity:0 ثم ظهور متأخر) كان بيخلي الكروت تتأخر في الظهور على الأجهزة البطيئة
+      لأن الأنيميشن مش بيبدأ إلا لما الخيط الرئيسي يفضى. بقت العناصر ظاهرة فورًا. */
+.studio .panel,.studio .card{animation:none !important;opacity:1 !important}
+.studio .steps span,.studio .notice{animation:none !important;opacity:1 !important;transform:none}
+
+/* 5) وضع الأجهزة الضعيفة (بيتفعّل تلقائيًا: معالج ≤4 أنوية، أو ذاكرة ≤4GB، أو الفريمات بطيئة، أو reduced-motion).
+      بيوقف كل الزخارف المتحركة والظلال الكبيرة في واجهة الموقع بس. */
+html.lite{scroll-behavior:auto}
+html.lite .studio:before{display:none !important}
+html.lite .studio .studio-top img,
+html.lite .studio .notice:before,
+html.lite .studio .notice .ni,
+html.lite .studio .design-card.is-on,
+html.lite .studio .design-card.is-on:after{animation:none !important}
+html.lite .studio .stage-wrap.glow:after{display:none !important}
+html.lite .studio .panel,html.lite .studio .card,html.lite .studio .stage-wrap,html.lite .studio .studio-top{box-shadow:none !important}
+html.lite .studio .panel,html.lite .studio .card,html.lite .studio .design-card,html.lite .studio .btn,html.lite .studio .mini{transition:none !important}
+</style>
 </head>
 <body>
 <main class="studio">
@@ -2267,6 +2345,9 @@ html,body{background:#041416 !important}
      <button type="button" class="is-on" data-gender="male">أستاذ</button><button type="button" data-gender="female">أستاذة</button>
     </div>
     <label class="field" style="margin-top:10px"><span>الاسم</span><input data-field="professor" value="" dir="auto" placeholder="مثال: أ.د. شوقي الصباغ"></label>
+<div class="xp-list" id="xpList"></div>
+<div class="xp-choose" id="xpChoose" hidden><span class="xp-q">اختر النوع:</span><div class="seg"><button type="button" data-xpadd="male">أستاذ</button><button type="button" data-xpadd="female">أستاذة</button></div><button type="button" class="xp-cancel" id="xpCancel">إلغاء</button></div>
+<button type="button" class="btn btn-quiet xp-add" id="xpAdd">＋ إضافة أستاذ أو أستاذة</button>
     <p class="hint">صورة الأستاذ أو الأستاذة حسب الاختيار. اترك الاسم فارغًا لإخفاء الشريط.</p>
    </article>
   </section>
@@ -3526,8 +3607,8 @@ const FORMATS={sq:{w:1200,h:1200,k:1.3,kmax:2.2,s:2,name:'مربع',maxw:760}};
 const BLANK='data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==';
 function booksSrc(){return curFmt.w===1500?ASSETS.books:BLANK}
 const DAYS=['السبت','الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة'];
-const sampleDraft={format:'sq',design:1,title:'امتحان أعمال السنة',examType:'quiz1',customExam:'',subject:'مبادئ إدارة الأعمال',level:'1',customLevel:'',section:'ar',customSection:'',system:'credit',customSystem:'',bis:false,day:'الأربعاء',date:'2026-11-11',showDate:true,showTime:true,hour:'9',minute:'00',period:'am',professor:'أ.د. شوقي الصباغ',gender:'male'};
-const emptyDraft={...sampleDraft,title:'',examType:'none',customExam:'',subject:'',level:'',customLevel:'',section:'',customSection:'',system:'',customSystem:'',bis:false,day:'',date:'',showDate:true,showTime:true,hour:'',minute:'00',period:'am',professor:''};
+const sampleDraft={format:'sq',design:1,title:'امتحان أعمال السنة',examType:'quiz1',customExam:'',subject:'مبادئ إدارة الأعمال',level:'1',customLevel:'',section:'ar',customSection:'',system:'credit',customSystem:'',bis:false,day:'الأربعاء',date:'2026-11-11',showDate:true,showTime:true,hour:'9',minute:'00',period:'am',professor:'أ.د. شوقي الصباغ',gender:'male',extraProfs:[]};
+const emptyDraft={...sampleDraft,title:'امتحان أعمال السنة',examType:'none',customExam:'',subject:'',level:'',customLevel:'',section:'',customSection:'',system:'',customSystem:'',bis:false,day:'',date:'',showDate:true,showTime:true,hour:'',minute:'00',period:'am',professor:''};
 let draft={...emptyDraft};
 let curFmt=FORMATS[draft.format];
 const poster=document.getElementById('poster');
@@ -3543,7 +3624,11 @@ function sectionLabel(){return draft.section==='ar'?'شعبة عربي':draft.se
 function systemLabel(){return draft.system==='credit'?'نظام الساعات المعتمدة':draft.system==='bis'?'برنامج BIS':draft.system==='old'?'اللائحة القديمة':draft.system==='custom'?draft.customSystem.trim():''}
 function metaLine(){const a=[levelLabel(),sectionLabel(),systemLabel()];if(draft.bis&&draft.system!=='bis')a.push('BIS');return a.filter(Boolean).join('  ·  ')}
 function formatDate(iso){if(!iso)return '';const [y,m,d]=iso.split('-');return y&&m&&d?`${Number(d)}/${Number(m)}/${y}`:''}
-function professorRole(){return draft.gender==='female'?'أستاذة المادة':'أستاذ المادة'}
+const MAX_EXTRA_PROFS=3;
+function profList(){const a=[{g:draft.gender==='female'?'female':'male',n:String(draft.professor||'').trim()}];(Array.isArray(draft.extraProfs)?draft.extraProfs:[]).slice(0,MAX_EXTRA_PROFS).forEach(x=>{if(x&&typeof x==='object')a.push({g:x.g==='female'?'female':'male',n:String(x.n||'').trim()})});return a}
+function namedProfs(){return profList().filter(x=>x.n)}
+function profGenders(){const l=namedProfs(),src=l.length?l:profList();return {m:src.some(x=>x.g==='male'),f:src.some(x=>x.g==='female')}}
+function professorRole(){const l=namedProfs();if(l.length<2){const g=l.length?l[0].g:(draft.gender==='female'?'female':'male');return g==='female'?'أستاذة المادة':'أستاذ المادة'}return l.every(x=>x.g==='female')?'أستاذات المادة':'أساتذة المادة'}
 function timeParts(){if(!draft.showTime||draft.hour==null||String(draft.hour).trim()==='')return null;const hour=String(Math.min(12,Math.max(1,Number(draft.hour))));const minute=String(Math.min(59,Math.max(0,Number(draft.minute)||0))).padStart(2,'0');return {clock:`${hour}:${minute}`,period:draft.period==='am'?'صباحًا':'مساءً'}}
 function icon(kind){
  const icons={
@@ -3555,19 +3640,19 @@ function icon(kind){
  return icons[kind]||'';
 }
 function personBadge(tone){
- const female=draft.gender==='female';
- const src=female?ASSETS.professorFemale:ASSETS.professor;
- const alt=female?'الأستاذة':'الأستاذ';
- return `<img class="badge professor-avatar" src="${src}" alt="${alt}">`;
+ const one=female=>`<img class="badge professor-avatar" src="${female?ASSETS.professorFemale:ASSETS.professor}" alt="${female?'الأستاذة':'الأستاذ'}">`;
+ const g=profGenders();
+ if(g.m&&g.f)return `<span class="pbadges" style="display:inline-flex;align-items:center;gap:4px;flex:0 0 auto">${one(false)}${one(true)}</span>`;
+ return one(g.f&&!g.m);
 }
 function headline(cls){const title=draft.title.trim(),tag=examTag();if(!title&&!tag)return '';return `<div class="${cls}"><p style="font-size:${headlineSize(title,tag)}px">${title?`<span>${esc(title)}</span>`:''}${tag?`<span class="exam-tag exam-${draft.examType}" dir="ltr">${title?' ':''}( ${esc(tag)} )</span>`:''}</p></div>`}
 function subjectBlock(cls,base,withBook=false){const subject=draft.subject.trim()||'اسم المادة';return `<div class="${cls}" ${draft.subject.trim()?'':'data-export="omit"'}>${withBook?icon('book'):''}<h2 class="display" style="font-size:${subjectSize(subject,base)}px">${esc(subject)}</h2></div>`}
 function whenRow(variant){const day=draft.day.trim(),dateText=formatDate(draft.date),time=timeParts();const hasDate=!!(draft.showDate&&(day||dateText)),hasTime=!!time;if(!hasDate&&!hasTime)return '';return `<div class="${variant}-when ${hasDate&&hasTime?'is-split':'is-single'}">${hasDate?`<div class="${variant}-card">${icon('calendar')}<div class="when-copy">${day?`<small>يوم ${esc(day)}</small>`:''}${dateText?`<strong dir="ltr" class="date-num">${dateText}</strong>`:''}</div></div>`:''}${hasTime?`<div class="${variant}-card">${icon('clock')}<div class="when-copy"><small>الساعة</small><strong class="time-strong"><span dir="ltr">${time.clock}</span><span class="period">${time.period}</span></strong></div></div>`:''}</div>`}
-function professor(cls,tone){const p=draft.professor.trim();return `<div class="${cls}" ${p?'':'data-export="omit"'}>${personBadge(tone)}<p>${p?`<span class="role">${professorRole()}</span><span> : </span><span class="pname">${esc(p)}</span>`:`<span class="ghost-inline">اسم أستاذ المادة</span>`}</p></div>`}
+function professor(cls,tone){const nl=namedProfs(),p=nl.map(x=>x.n).join(' - ');const pHtml=nl.map((x,i)=>`<span style="white-space:nowrap">${esc(x.n)}${i<nl.length-1?' -':''}</span>`).join(' ');return `<div class="${cls}" ${p?'':'data-export="omit"'}>${personBadge(tone)}<p${namedProfs().length>=3?' data-wrap="1"':''}>${p?`<span class="role">${professorRole()}</span><span> : </span><span class="pname">${nl.length>1?pHtml:esc(p)}</span>`:`<span class="ghost-inline">اسم أستاذ المادة</span>`}</p></div>`}
 function corners(){return `<i class="corner c-tr"></i><i class="corner c-tl"></i><i class="corner c-br"></i><i class="corner c-bl"></i>`}
 function design1(){return `<div class="design-root d1"><img class="fill-photo" src="${ASSETS.campus}" alt=""><div class="d1-shade"></div><div class="d1-frame"><header class="d1-head"><div class="d1-brand"><p class="display d1-college">كلية التجارة</p><i class="d1-rule"></i><p class="d1-sub">جامعة المنوفية</p></div><img class="d1-logo" src="${ASSETS.logo}" alt="شعار كلية التجارة جامعة المنوفية"><div class="d1-brand"><p class="display d1-uni">جامعة المنوفية</p><i class="d1-rule"></i><p class="d1-latin" dir="ltr">Menoufia University</p></div></header><div class="d1-ribbon"><p class="display">إعلان هام</p>${icon('megaphone')}</div><div class="d1-body">${headline('d1-title')}${subjectBlock('d1-subject',54,true)}${metaLine()?`<p class="d1-meta">${esc(metaLine())}</p>`:''}${whenRow('d1')}${professor('d1-prof','light')}</div></div><img class="d1-books" src="${booksSrc()}" alt=""></div>`}
 function design2(){return `<div class="design-root d2"><div class="d2-sheet"><header class="d2-head"><img src="${ASSETS.logo}" alt="شعار كلية التجارة جامعة المنوفية"><p class="d2-kicker" dir="ltr">Faculty of Commerce</p><h2 class="display">كلية التجارة</h2><p class="d2-uni">جامعة المنوفية<span dir="ltr">Menoufia University</span></p></header><div class="d2-photo"><img src="${ASSETS.campus}" alt=""><span>حرم جامعة المنوفية — شبين الكوم</span></div><p class="d2-alert display">إعلان هام</p>${headline('d2-title')}${subjectBlock('d2-subject',46)}${metaLine()?`<p class="d2-meta">${esc(metaLine())}</p>`:''}${whenRow('d2')}${professor('d2-prof','dark')}</div></div>`}
-function design3(){return `<div class="design-root d3"><img class="fill-photo" src="${ASSETS.campus}" alt=""><div class="d3-shade"></div>${corners()}<header class="d3-top"><img src="${ASSETS.logo}" alt="شعار كلية التجارة جامعة المنوفية"><div><p class="display">كلية التجارة</p><p>جامعة المنوفية</p><p class="latin" dir="ltr">Menoufia University</p></div></header><div class="d3-copy"><p class="d3-alert">إعلان هام</p>${headline('d3-title')}${subjectBlock('d3-subject',50)}${metaLine()?`<p class="d3-meta">${esc(metaLine())}</p>`:''}${whenRow('d3')}${professor('d3-prof','light')}</div><img class="d3-books" src="${booksSrc()}" alt=""></div>`}
+function design3(){return `<div class="design-root d3"><img class="fill-photo" src="${ASSETS.campus}" alt=""><div class="d3-shade"></div>${corners()}<header class="d3-top"><img src="${ASSETS.logo}" alt="شعار كلية التجارة جامعة المنوفية"><div><p class="display">كلية التجارة</p><p>جامعة المنوفية</p><p class="latin" dir="ltr">Menoufia University</p></div></header><div class="d3-copy"><p class="d3-alert">إعلان هام</p>${headline('d3-title')}${subjectBlock('d3-subject',60)}${metaLine()?`<p class="d3-meta">${esc(metaLine())}</p>`:''}${whenRow('d3')}${professor('d3-prof','light')}</div><img class="d3-books" src="${booksSrc()}" alt=""></div>`}
 function design4(){return `<div class="design-root d4"><img class="fill-photo d4-photo" src="${ASSETS.campus}" alt=""><div class="d4-shade"></div><div class="d4-frame"></div><header class="d4-top"><div class="d4-brand"><p class="display">كلية التجارة</p><p>جامعة المنوفية</p></div><img src="${ASSETS.logo}" alt="شعار كلية التجارة جامعة المنوفية"><div class="d4-brand end"><p class="display">جامعة المنوفية</p><p dir="ltr">Menoufia University</p></div></header><div class="d4-stack"><div class="d4-alert"><p class="display">إعلان هام</p>${icon('megaphone')}</div>${headline('d4-title')}${subjectBlock('d4-subject',56,true)}${metaLine()?`<p class="d4-meta">${esc(metaLine())}</p>`:''}${whenRow('d4')}${professor('d4-prof','light')}</div></div>`}
 function design5(){return `<div class="design-root d5">${corners()}<div class="d5-inner"><div class="d5-seal"><img src="${ASSETS.logo}" alt="شعار كلية التجارة جامعة المنوفية"></div><p class="d5-faculty display">كلية التجارة</p><p class="d5-uni">جامعة المنوفية</p><p class="d5-latin" dir="ltr">Faculty of Commerce · Menoufia University</p><p class="d5-alert">إعلان هام</p>${headline('d5-title')}${subjectBlock('d5-subject',58)}${metaLine()?`<p class="d5-meta">${esc(metaLine())}</p>`:''}${whenRow('d5')}${professor('d5-prof','light')}</div></div>`}
 function overflows(el,H){
@@ -3583,7 +3668,7 @@ function renderInto(el,key,forceK){const f0=FORMATS[key]||FORMATS.sq;const prev=
  let lo=1,hi=f0.kmax,best=1;paint(hi);
  if(!overflows(el,f0.h)){best=hi}else{for(let i=0;i<8;i++){const mid=(lo+hi)/2;paint(mid);if(overflows(el,f0.h))hi=mid;else{lo=mid;best=mid}}}
  paint(Math.round(best*.97*100)/100);curFmt=prev}
-function fitProf(root){root.querySelectorAll('[class$="-prof"] p').forEach(p=>{const par=p.parentElement,cs=getComputedStyle(par);let avail=par.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);const gap=parseFloat(cs.columnGap)||0;[...par.children].forEach(c=>{if(c!==p)avail-=c.offsetWidth+gap});avail=avail*.97-6;const spans=[...p.children];spans.forEach(sp=>{sp.dataset.f=parseFloat(getComputedStyle(sp).fontSize)});let r=1;const set=()=>spans.forEach(sp=>sp.style.fontSize=(sp.dataset.f*r)+'px');set();while(p.scrollWidth>avail&&r>.45){r-=.03;set()}})}
+function fitProf(root){root.querySelectorAll('[class$="-prof"] p').forEach(p=>{const par=p.parentElement,cs=getComputedStyle(par);const pcs=par.parentElement?getComputedStyle(par.parentElement):null;const capW=pcs?par.parentElement.clientWidth-parseFloat(pcs.paddingLeft)-parseFloat(pcs.paddingRight):1e9;let avail=Math.min(par.clientWidth,capW)-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);const gap=parseFloat(cs.columnGap)||0;[...par.children].forEach(c=>{if(c!==p)avail-=c.offsetWidth+gap});avail=avail*.97-6;const spans=[...p.children];spans.forEach(sp=>{sp.dataset.f=parseFloat(getComputedStyle(sp).fontSize)});let r=1;const set=()=>spans.forEach(sp=>sp.style.fontSize=(sp.dataset.f*r)+'px');set();while(p.scrollWidth>avail&&r>.45){r-=.03;set()}if(p.dataset.wrap==='1'&&r<.8){r=1;set();p.style.whiteSpace='normal';p.style.maxWidth=avail+'px';p.style.textWrap='balance';p.style.setProperty('line-height','1.4','important');const mfs=()=>Math.max(...spans.map(sp=>parseFloat(getComputedStyle(sp).fontSize)));const fixP=()=>{p.style.fontSize=mfs()+'px'};fixP();const one=()=>{p.style.whiteSpace='nowrap';const h=p.scrollHeight;p.style.whiteSpace='normal';return h};while((p.scrollHeight>one()*2.15||p.scrollWidth>avail+1)&&r>.45){r-=.03;set();fixP()}}})}
 function applyStage(){const f=FORMATS[draft.format];curFmt=f;stage.style.aspectRatio=f.w+' / '+f.h;stage.style.maxWidth=f.maxw+'px';stageScale.style.width=f.w+'px';stageScale.style.height=f.h+'px';setScale()}
 function renderPoster(){applyStage();renderInto(poster,draft.format);fitProf(poster)}
 function update(patch){draft={...draft,...patch};renderPoster();syncConditionalUI();statusEl.textContent='أي تعديل في الإعدادات يظهر فورًا على الإعلان.';statusEl.classList.remove('error')}
@@ -3603,7 +3688,7 @@ function syncConditionalUI(){
  document.getElementById('designHint').textContent=DESIGN_INFO[draft.design].hint;
  document.querySelectorAll('[data-format]').forEach(b=>{const on=b.dataset.format===draft.format;b.classList.toggle('is-on',on);b.setAttribute('aria-checked',String(on));});
 }
-function writeForm(){document.querySelectorAll('[data-field]').forEach(el=>{const key=el.dataset.field;if(draft[key]!==undefined)el.value=draft[key]});syncConditionalUI();}
+function writeForm(){document.querySelectorAll('[data-field]').forEach(el=>{const key=el.dataset.field;if(draft[key]!==undefined)el.value=draft[key]});syncConditionalUI();if(window.renderExtraProfs)window.renderExtraProfs()}
 document.querySelectorAll('[data-field]').forEach(el=>{const ev=el.tagName==='SELECT'||el.type==='date'?'change':'input';el.addEventListener(ev,e=>{const key=el.dataset.field;const v=e.target.value;if(key==='date'){const day=v?new Date(v+'T12:00:00').getDay():null;const dayName=day===null?null:['الأحد','الاثنين','الثلاثاء','الأربعاء','الخميس','الجمعة','السبت'][day];update({date:v,day:dayName||''});const dayField=document.querySelector('[data-field="day"]');if(dayField)dayField.value=dayName||''}else update({[key]:v})})});
 document.querySelectorAll('[data-toggle]').forEach(b=>b.addEventListener('click',()=>update({[b.dataset.toggle]:!draft[b.dataset.toggle]})));
 document.querySelectorAll('[data-gender]').forEach(b=>b.addEventListener('click',()=>update({gender:b.dataset.gender})));
@@ -3889,7 +3974,7 @@ writeForm();renderPoster();
   var wrapped=function(){
     if(busy()){if(t){clearTimeout(t);t=null}return orig.apply(this,arguments)}
     if(t)clearTimeout(t);
-    t=setTimeout(function(){t=null;if(busy())return;orig()},140);
+    t=setTimeout(function(){t=null;if(busy())return;orig()},window.__lite?320:140);
   };
   wrapped.__debounced=true;
   window.renderPoster=wrapped;
@@ -3914,7 +3999,7 @@ writeForm();renderPoster();
     if(w.length)L.push('📅 '+w.join(' – '));
     var tm=timeParts();
     if(tm)L.push('🕘 الساعة '+tm.clock+' '+tm.period);
-    var pr=draft.professor.trim();
+    var pr=namedProfs().map(function(x){return x.n}).join(' - ');
     if(pr)L.push('👨‍🏫 '+professorRole()+': '+pr);
     return L.join('\n');
   }
@@ -4037,6 +4122,69 @@ writeForm();renderPoster();
   var old=window.__itvAfterRender;
   window.__itvAfterRender=function(el){var r=typeof old==='function'?old.apply(this,arguments):undefined;stamp(el);return r};
   try{stamp(document.getElementById('poster'))}catch(e){}
+})();
+</script>
+<script data-xprofs>
+(function(){
+  var list=document.getElementById('xpList'),choose=document.getElementById('xpChoose'),addBtn=document.getElementById('xpAdd'),cancel=document.getElementById('xpCancel');
+  if(!list||!choose||!addBtn)return;
+  function extras(){return (Array.isArray(draft.extraProfs)?draft.extraProfs:[]).slice(0,MAX_EXTRA_PROFS)}
+  function sync(){var full=extras().length>=MAX_EXTRA_PROFS;choose.hidden=true;addBtn.hidden=full}
+  window.renderExtraProfs=function(){
+    list.innerHTML='';
+    extras().forEach(function(x,i){
+      var fem=x.g==='female',row=document.createElement('div');row.className='xp-row';
+      var tag=document.createElement('span');tag.className='xp-tag';tag.textContent=fem?'أستاذة':'أستاذ';
+      var lab=document.createElement('label');lab.className='field';
+      var inp=document.createElement('input');inp.type='text';inp.dir='auto';inp.value=x.n||'';
+      inp.placeholder=fem?'اسم الأستاذة':'اسم الأستاذ';inp.setAttribute('aria-label',inp.placeholder);
+      inp.addEventListener('input',function(){update({extraProfs:extras().map(function(y,j){return j===i?{g:y.g,n:inp.value}:y})})});
+      lab.appendChild(inp);
+      var del=document.createElement('button');del.type='button';del.className='xp-del';del.textContent='×';del.setAttribute('aria-label','حذف');
+      del.addEventListener('click',function(){update({extraProfs:extras().filter(function(_,j){return j!==i})});window.renderExtraProfs()});
+      row.appendChild(tag);row.appendChild(lab);row.appendChild(del);list.appendChild(row);
+    });
+    sync();
+  };
+  addBtn.addEventListener('click',function(){choose.hidden=false;addBtn.hidden=true});
+  cancel.addEventListener('click',sync);
+  choose.querySelectorAll('[data-xpadd]').forEach(function(b){b.addEventListener('click',function(){
+    if(extras().length>=MAX_EXTRA_PROFS)return;
+    update({extraProfs:extras().concat([{g:b.dataset.xpadd==='female'?'female':'male',n:''}])});
+    window.renderExtraProfs();
+    var ins=list.querySelectorAll('input');if(ins.length)ins[ins.length-1].focus();
+  })});
+  window.renderExtraProfs();
+})();
+</script>
+<script data-perf2>
+/* كشف الجهاز الضعيف وتفعيل class="lite" على <html>. ما بيلمسش الإعلان ولا التحميل. */
+(function(){
+  var de=document.documentElement;
+  window.__lite=false;
+  function setLite(v){if(v===window.__lite)return;window.__lite=v;de.classList.toggle('lite',v)}
+  var lite=false;
+  try{
+    var cores=navigator.hardwareConcurrency||8,mem=navigator.deviceMemory||8;
+    if(cores<=4||mem<=4)lite=true;
+    if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)lite=true;
+  }catch(e){}
+  if(lite){setLite(true);return}
+  /* قياس سرعة الفريمات بعد التحميل: لو الوسيط أبطأ من ~33fps نفعّل الوضع الخفيف */
+  function probe(){
+    var gaps=[],last=0,n=0;
+    function tick(t){
+      if(document.hidden)return;
+      if(last)gaps.push(t-last);
+      last=t;n++;
+      if(n<50)return requestAnimationFrame(tick);
+      gaps=gaps.slice(8).sort(function(a,b){return a-b});
+      if(gaps[Math.floor(gaps.length/2)]>30)setLite(true);
+    }
+    requestAnimationFrame(tick);
+  }
+  function start(){setTimeout(probe,700)}
+  if(document.readyState==='complete')start();else window.addEventListener('load',start);
 })();
 </script>
 </body>
