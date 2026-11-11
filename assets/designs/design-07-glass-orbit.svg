@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 560" fill="none">
+ <defs>
+  <linearGradient id="g" x1="120" y1="75" x2="500" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#B5FFFF" stop-opacity=".9"/><stop offset=".35" stop-color="#28C6E8" stop-opacity=".55"/><stop offset="1" stop-color="#2752A0" stop-opacity=".18"/></linearGradient>
+  <linearGradient id="h" x1="190" y1="40" x2="430" y2="490" gradientUnits="userSpaceOnUse"><stop stop-color="#F2FCFF" stop-opacity=".85"/><stop offset=".45" stop-color="#5FE5FF" stop-opacity=".25"/><stop offset="1" stop-color="#3479CC" stop-opacity=".06"/></linearGradient>
+  <linearGradient id="i" x1="145" y1="340" x2="480" y2="475" gradientUnits="userSpaceOnUse"><stop stop-color="#31E7F0"/><stop offset="1" stop-color="#876BFF"/></linearGradient>
+  <filter id="blur" x="15" y="5" width="590" height="550" filterUnits="userSpaceOnUse"><feGaussianBlur stdDeviation="13"/></filter>
+ </defs>
+ <ellipse cx="304" cy="468" rx="196" ry="30" fill="#27D7F0" opacity=".24" filter="url(#blur)"/>
+ <ellipse cx="307" cy="273" rx="202" ry="105" transform="rotate(-28 307 273)" stroke="#39E6F2" stroke-width="15" opacity=".25"/>
+ <ellipse cx="307" cy="273" rx="202" ry="105" transform="rotate(-28 307 273)" stroke="url(#i)" stroke-width="5"/>
+ <ellipse cx="307" cy="273" rx="160" ry="225" transform="rotate(34 307 273)" stroke="#A1F7FF" stroke-width="3" opacity=".65"/>
+ <path d="m126 218 173-139 209 106-45 204-219 99-151-122Z" fill="url(#g)" stroke="#BDFBFF" stroke-opacity=".76" stroke-width="4"/>
+ <path d="m126 218 173 75 209-108-45 204-219 99-151-122Z" fill="#0F5D91" fill-opacity=".28"/>
+ <path d="m299 79 0 214 209-108" stroke="#D9FFFF" stroke-width="3" opacity=".7"/>
+ <path d="m299 293-6 195" stroke="#8BEAFF" stroke-width="3" opacity=".5"/>
+ <path d="m126 218 173 75 0-214" stroke="#E6FFFF" stroke-width="3" opacity=".48"/>
+ <circle cx="508" cy="184" r="15" fill="#F4C6FF"/><circle cx="112" cy="359" r="11" fill="#63F2E6"/>
+ <path d="M130 128 165 92M456 422l42 25" stroke="#D9FFFF" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+</svg>

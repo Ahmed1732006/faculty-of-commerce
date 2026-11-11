@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+<script src="../js/perf.js"></script>
+<link rel="preload" href="../assets/fonts/cairo-arabic-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/cairo-arabic-700.woff2" as="font" type="font/woff2" crossorigin>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0e1214">
+  <meta name="description" content="استوديو إعداد إعلانات وتنبيهات كلية التجارة بجامعة المنوفية">
+  <title>استوديو الإعلانات | كلية التجارة - جامعة المنوفية</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon-64.png">
+  <link rel="apple-touch-icon" href="../assets/images/apple-touch-icon.png">
+  <link rel="stylesheet" href="../css/main.css">
+  <link rel="stylesheet" href="../css/enhancements.css">
+  <link rel="stylesheet" href="../css/designs-6-11.css">
+  <link rel="stylesheet" href="../css/designs-12-21-added.css">
+  <link rel="stylesheet" href="css/announcement.css">
+  <link rel="stylesheet" href="css/ui-pro.css">
+<link rel="stylesheet" href="../css/perf.css">
+</head>
+<body>
+<main class="studio announcement-studio pro">
+  <header class="pro-top">
+    <img src="../assets/images/university-logo.png" alt="شعار كلية التجارة">
+    <div><h1>استوديو الإعلانات</h1><p>كلية التجارة · جامعة المنوفية</p></div>
+    <a class="site-switch to-quiz" href="../index.html" aria-label="موقع إعلانات الكويز"><span class="ss-ic"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3.5" width="14" height="17" rx="2.2"/><path d="M9 3.5h6v2.5H9z"/><path d="M8.5 11l1.5 1.5 3-3M8.5 16h7"/></svg></span><span class="ss-tx">موقع إعلانات الكويز</span><span class="ss-ar"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></span></a>
+  </header>
+
+  <div class="pro-layout">
+    <section class="pro-preview" aria-label="معاينة الإعلان">
+      <div class="stage announcement-stage" id="stage">
+        <div class="stage-pages" id="stagePages" aria-live="polite"></div>
+      </div>
+      <div class="page-hint" id="pageHint">المعاينة تظهر هنا.</div>
+      <div class="preview-strip" id="previewStrip" aria-label="التنقل بين صفحات المعاينة"></div>
+      <div class="actions">
+        <button class="btn btn-gold" id="downloadPng" type="button">تحميل PNG</button>
+        <button class="btn btn-line" id="downloadAll" type="button">كل التصميمات</button>
+        <button class="btn btn-line" id="copyPostBtn" type="button">نسخ النص</button>
+        <button class="btn btn-quiet" id="sampleBtn" type="button">مثال جاهز</button>
+        <button class="btn btn-quiet" id="emptyBtn" type="button">إعلان فارغ</button>
+      </div>
+      <p class="status" id="status" aria-live="polite">اكتب بيانات الإعلان، وستتحدث المعاينة تلقائيًا.</p>
+    </section>
+
+    <section class="pro-controls">
+      <nav class="tabs" role="tablist" aria-label="أقسام التحرير">
+        <button class="tab is-on" type="button" role="tab" data-tab="content" aria-selected="true"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span>المحتوى</span></button>
+        <button class="tab" type="button" role="tab" data-tab="design" aria-selected="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg><span>التصميم</span></button>
+        <button class="tab" type="button" role="tab" data-tab="details" aria-selected="false"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span>التفاصيل</span></button>
+      </nav>
+
+      <div class="pane is-on" data-pane="content">
+        <div class="pro-card">
+          <div class="mode-switch" role="group" aria-label="نوع الإعلان">
+            <button type="button" class="mode-button is-on" data-mode="normal" aria-pressed="true"><span class="mode-icon">▤</span><span><strong>إعلان عادي</strong><small>خبر أو تنبيه أو توجيه</small></span></button>
+            <button type="button" class="mode-button" data-mode="students" aria-pressed="false"><span class="mode-icon">♙</span><span><strong>إعلان طالب</strong><small>قائمة أسماء طلاب</small></span></button>
+          </div>
+        </div>
+
+        <div class="pro-card">
+          <div class="row-between topic-toggle-row"><h3>الموضوع <em>اختياري</em></h3>
+            <button type="button" class="switch" id="topicToggle" role="switch" aria-checked="false" aria-label="إظهار الموضوع"><i></i></button>
+          </div>
+          <label class="field topic-field" id="topicField" hidden>
+            <input id="topicInput" type="text" dir="auto" maxlength="120" placeholder="مثال: تنبيه مهم لطلاب الكلية">
+          </label>
+        </div>
+
+        <div class="pro-card">
+          <h3>نص الإعلان</h3>
+          <label class="field">
+            <textarea id="noticeText" class="notice-editor" dir="auto" rows="7" placeholder="اكتب نص الإعلان هنا..."></textarea>
+          </label>
+          <div class="text-nav" id="textNav" role="toolbar" aria-label="أدوات النص">
+            <button type="button" data-nav="word" class="nav-accent">تحديد الكلمة</button>
+            <button type="button" id="smartFmtBtn" class="nav-accent smart-btn" aria-expanded="false">✨ تنسيق تلقائي للموضوع</button>
+          </div>
+          <div class="smart-panel" id="smartPanel" hidden>
+            <button type="button" data-smart="clean" class="smart-opt"><strong>1) تنظيف النص</strong><small>يمسح الرموز الغريبة (* # ~ | وغيرها) والأسطر الفاضية والمسطرة ويرتّب الشكل</small></button>
+            <button type="button" data-smart="mark" class="smart-opt"><strong>2) تمييز تلقائي ذكي</strong><small>يلاقي أهم الكلام (مواعيد، تنبيهات، أماكن، مطلوب…) ويميّزه بنفسه ويتعلّم منك</small></button>
+            <button type="button" data-smart="all" class="smart-opt"><strong>3) تنسيق شامل</strong><small>تنظيف + ترتيب + تمييز في خطوة واحدة</small></button>
+            <p class="smart-msg" id="smartMsg" aria-live="polite"></p>
+            <div class="smart-foot"><button type="button" id="smartUndo" hidden>↩ تراجع</button><span id="smartLearnInfo"></span><button type="button" id="smartForget">مسح اللي اتعلّمته</button></div>
+          </div>
+          <div class="sel-bar" id="selBar" hidden>
+            <div class="sel-bar-head"><strong id="selBarTitle">تمييز الكلمة المحددة</strong><span id="selBarText"></span><button type="button" id="selBarClose" aria-label="إغلاق">×</button></div>
+            <div class="sel-bar-row">
+              <select id="selStyle" aria-label="نوع التمييز">
+                <option value="frame">إطار أنيق</option><option value="fill">خلفية ملونة</option><option value="underline">خط سفلي</option><option value="double">خط سفلي مزدوج</option><option value="pill">شارة مستديرة</option><option value="marker">تظليل قلم</option>
+              </select>
+              <input type="color" id="selColor" value="#f0c76b" aria-label="لون التمييز">
+              <button type="button" class="tool-button save-tool" id="selApply">تمييز</button>
+              <button type="button" class="tool-button clear-tool" id="selDelete" hidden>حذف التمييز</button>
+            </div>
+          </div>
+          <details class="fold" data-tone="mint">
+            <summary><span class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16v4z"/><path d="M13.5 6.5l4 4"/></svg></span><span class="ft"><strong>تمييز كلمات داخل النص</strong><small>ظلّل كلمة أو عبارة بإطار أو لون أو خط</small></span><span class="fc" aria-hidden="true"></span></summary>
+            <div class="highlight-toolbar" aria-label="اختيار شكل تمييز النص">
+          <label class="highlight-style-field"><span class="toolbar-title">شكل التمييز:</span>
+            <select id="highlightStyle" class="highlight-style-select">
+              <option value="frame">إطار أنيق</option>
+              <option value="fill">خلفية ملونة</option>
+              <option value="underline">خط سفلي</option>
+              <option value="double">خط سفلي مزدوج</option>
+              <option value="pill">شارة مستديرة</option>
+              <option value="marker">تظليل قلم</option>
+            </select>
+          </label>
+          <label class="highlight-color-field"><span>اللون:</span><input id="highlightColor" type="color" value="#f0c76b" aria-label="لون التمييز"></label>
+          <button type="button" class="tool-button save-tool" id="saveHighlightBtn">حفظ التمييز</button>
+          <button type="button" class="tool-button clear-tool" id="clearHighlightsBtn">مسح الكل</button>
+          <button type="button" class="tool-button" id="restoreHighlightsBtn">↩ استرجاع التمييز</button>
+        </div>
+        <p class="hint" id="selectionHint">حدد الكلمة أو العبارة بإصبعك داخل نص الإعلان، ثم اختر شكل التمييز واضغط «حفظ التمييز». يمكنك حفظ أكثر من تمييز بأشكال مختلفة.</p>
+        <div class="saved-highlights" id="savedHighlights"></div>
+            <p class="hint" id="selectionHint">حدد الكلمة داخل النص، اختر الشكل واضغط «حفظ التمييز».</p>
+            <div class="saved-highlights" id="savedHighlights"></div>
+          </details>
+        </div>
+
+        <article class="pro-card" id="studentsCard" hidden>
+        <h3>قائمة الطلاب المطلوب حضورهم</h3>
+        <p class="hint">أضف اسم كل طالب. ويمكن فتح «معلومات إضافية» بجوار الاسم وإضافة الفرقة أو الشعبة أو أي بيانات تريدها.</p>
+        <div id="studentsEditor" class="dynamic-list students-editor"></div>
+        <button type="button" class="btn btn-quiet add-row-btn" id="addStudentBtn">＋ إضافة طالب</button>
+      </article>
+
+        <div class="pro-card">
+          <details class="fold fold-flat" data-tone="amber">
+            <summary><span class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l9 16H3L12 3z"/><path d="M12 10v4M12 17.5v.01"/></svg></span><span class="ft"><strong>توجيه عاجل <em>اختياري</em></strong><small>رسالة بارزة فوق شريط التاريخ والمكان</small></span><span class="fc" aria-hidden="true"></span></summary>
+            <div class="guidance-card" id="guidanceCard">
+          <div class="supervision-inline-heading"><strong>توجيه عاجل — اختياري</strong><span>يظهر بشكل بارز فوق شريط التاريخ والوقت والمكان</span></div>
+          <p class="hint">اكتب توجيهًا مهمًا مثل: «يرجى التوجه إلى شؤون الطلاب في أقصى سرعة» واختر لونه.</p>
+          <label class="field guidance-title-field"><span>عنوان التوجيه (يمكن تغييره أو تركه فارغًا)</span><input id="guidanceTitleInput" type="text" maxlength="30" value="توجيه مهم" placeholder="توجيه مهم"></label>
+          <div class="guidance-controls">
+            <label class="field guidance-text-field"><span>نص التوجيه</span><input id="guidanceInput" type="text" maxlength="180" placeholder="يرجى التوجه إلى شؤون الطلاب في أقصى سرعة"></label>
+            <label class="field guidance-color-field"><span>لون التوجيه</span><input id="guidanceColorInput" type="color" value="#efb34f" aria-label="لون التوجيه"></label>
+          </div>
+          <button type="button" class="btn btn-quiet" id="studentGuidanceBtn" hidden>＋ إضافة توجيه جاهز للطلاب</button>
+        </div>
+          </details>
+        </div>
+      </div>
+
+      <div class="pane" data-pane="design">
+        <div class="pro-card">
+          <h3>اختر التصميم</h3>
+          <div class="designs" id="designs" role="radiogroup" aria-label="تصميمات الإعلان">
+        <button class="design-card is-on" data-style="17" type="button" role="radio" aria-checked="true"><span class="mini mini-17"><i></i><i></i><i></i></span><strong><em class="d-num">1</em> الباوهاوس</strong><span>هندسة جريئة</span></button>
+        <button class="design-card" data-style="15" type="button" role="radio" aria-checked="false"><span class="mini mini-15"><i></i><i></i><i></i></span><strong><em class="d-num">2</em> المكتب</strong><span>دفء المكتبة</span></button>
+        <button class="design-card" data-style="19" type="button" role="radio" aria-checked="false"><span class="mini mini-19"><i></i><i></i><i></i></span><strong><em class="d-num">3</em> المدار</strong><span>طبقات متدفقة</span></button>
+        <button class="design-card" data-style="6" type="button" role="radio" aria-checked="false"><span class="mini mini-6"><i></i><i></i><i></i></span><strong><em class="d-num">4</em> المفكرة</strong><span>إعلان تصويري</span></button>
+        <button class="design-card" data-style="9" type="button" role="radio" aria-checked="false"><span class="mini mini-9"><i></i><i></i><i></i></span><strong><em class="d-num">5</em> الدفتر</strong><span>كولاج مكتبي</span></button>
+        <button class="design-card" data-style="4" type="button" role="radio" aria-checked="false"><span class="mini mini-4"><i></i><i></i><i></i></span><strong><em class="d-num">6</em> الحرم</strong><span>هوية الجامعة</span></button>
+        <button class="design-card" data-style="2" type="button" role="radio" aria-checked="false"><span class="mini mini-2"><i></i><i></i><i></i></span><strong><em class="d-num">7</em> الوثيقة</strong><span>خطاب رسمي</span></button>
+        <button class="design-card" data-style="5" type="button" role="radio" aria-checked="false"><span class="mini mini-5"><i></i><i></i><i></i></span><strong><em class="d-num">8</em> الختم</strong><span>طابع رسمي</span></button>
+        <button class="design-card" data-style="11" type="button" role="radio" aria-checked="false"><span class="mini mini-11"><i></i><i></i><i></i></span><strong><em class="d-num">9</em> الظرف الأكاديمي</strong><span>كولاج كلاسيكي</span></button>
+        <button class="design-card" data-style="20" type="button" role="radio" aria-checked="false"><span class="mini mini-20"><i></i><i></i><i></i></span><strong><em class="d-num">10</em> الرواق</strong><span>قوس معماري</span></button>
+        <button class="design-card" data-style="21" type="button" role="radio" aria-checked="false"><span class="mini mini-21"><i></i><i></i><i></i></span><strong><em class="d-num">11</em> الجريدة</strong><span>صفحة افتتاحية</span></button>
+        <button class="design-card" data-style="16" type="button" role="radio" aria-checked="false"><span class="mini mini-16"><i></i><i></i><i></i></span><strong><em class="d-num">12</em> المفكرة التحريرية</strong><span>تقويم ورقي</span></button>
+        <button class="design-card" data-style="14" type="button" role="radio" aria-checked="false"><span class="mini mini-14"><i></i><i></i><i></i></span><strong><em class="d-num">13</em> المفكرة البنفسجية</strong><span>تقويم حلزوني</span></button>
+        <button class="design-card" data-style="13" type="button" role="radio" aria-checked="false"><span class="mini mini-13"><i></i><i></i><i></i></span><strong><em class="d-num">14</em> دفتر الأفكار</strong><span>اسكتش أكاديمي</span></button>
+        <button class="design-card" data-style="12" type="button" role="radio" aria-checked="false"><span class="mini mini-12"><i></i><i></i><i></i></span><strong><em class="d-num">15</em> المسودة</strong><span>كولاج ورقي</span></button>
+        <button class="design-card" data-style="18" type="button" role="radio" aria-checked="false"><span class="mini mini-18"><i></i><i></i><i></i></span><strong><em class="d-num">16</em> دفتر المحاضرة</strong><span>ملاحظات يدوية</span></button>
+        <button class="design-card" data-style="10" type="button" role="radio" aria-checked="false"><span class="mini mini-10"><i></i><i></i><i></i></span><strong><em class="d-num">17</em> المفكرة ثلاثية الأبعاد</strong><span>تكوين مجسم</span></button>
+        <button class="design-card" data-style="1" type="button" role="radio" aria-checked="false"><span class="mini mini-1"><i></i><i></i><i></i></span><strong><em class="d-num">18</em> الديوان</strong><span>النسخة الملكية</span></button>
+        <button class="design-card" data-style="3" type="button" role="radio" aria-checked="false"><span class="mini mini-3"><i></i><i></i><i></i></span><strong><em class="d-num">19</em> الرخام</strong><span>ليل ذهبي</span></button>
+      </div>
+        </div>
+      </div>
+
+      <div class="pane" data-pane="details">
+        <div class="pro-card">
+          <h3>التاريخ والوقت</h3>
+        <p class="hint">يمكن إضافة أكثر من يوم أو ساعة (مثلًا يوم 11 ويوم 12). اسم اليوم يُضاف تلقائيًا بجوار كل تاريخ، وكلها تظهر في الصفحة الأخيرة.</p>
+        <div id="scheduleEditor" class="dynamic-list"></div>
+        <button type="button" class="btn btn-quiet add-row-btn" id="addScheduleBtn">＋ إضافة موعد (يوم / ساعة)</button>
+      
+        </div>
+        <div class="pro-card">
+          <h3>المكان</h3>
+          
+        <p class="hint">يمكن إضافة أكثر من مكان. اختر مدرجًا أو قاعة، أو اكتب اسم المكان بنفسك.</p>
+        <div id="locationsEditor" class="dynamic-list"></div>
+        <button type="button" class="btn btn-quiet add-row-btn" id="addLocationBtn">＋ إضافة مكان</button>
+      
+        </div>
+        <div class="pro-card">
+          <details class="fold fold-flat" data-tone="blue" open>
+            <summary><span class="fi"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="3.5"/><path d="M5 20c0-3.6 3-6 7-6s7 2.4 7 6"/></svg></span><span class="ft"><strong>تحت إشراف <em>اختياري</em></strong><small>حتى 5 أسماء مع بادئة وعنوان قابل للتعديل</small></span><span class="fc" aria-hidden="true"></span></summary>
+            <div class="supervision-inline" id="supervisionCard" hidden>
+          <div class="supervision-inline-heading"><strong>تحت إشراف — اختياري</strong><span>متاح للإعلان العادي وإعلان الطالب · حتى 5 أسماء</span></div>
+          <p class="hint">أضف أسماء المشرفين هنا. سيظهر هذا القسم بوضوح في الصورة، ويمكنك تعديل عنوانه وترتيب الأسماء.</p>
+          <label class="field supervision-title-field"><span>عنوان الإشراف (يمكن تغييره)</span><input id="supervisionTitleInput" type="text" maxlength="40" value="تحت إشراف" placeholder="تحت إشراف"></label>
+          <label class="field supervision-title-field"><span>بادئة قبل أسماء المشرفين (اختياري)</span><input id="supervisionPrefixInput" type="text" maxlength="20" placeholder="مثال: أ. د."></label>
+          <div id="supervisorsEditor" class="dynamic-list supervisors-editor"></div>
+          <button type="button" class="btn btn-quiet add-row-btn" id="addSupervisorBtn">＋ إضافة اسم تحت الإشراف</button>
+        </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </div>
+  <footer class="studio-footer">كلية التجارة — جامعة المنوفية</footer>
+</main>
+<script src="../js/vendor/modern-screenshot.js"></script>
+<script src="js/enhancements/11-local-export-assets.js"></script>
+<script src="js/announcement-app.js"></script>
+<script src="js/ui-pro.js"></script>
+</body>
+</html>

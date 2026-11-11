@@ -1,0 +1,5 @@
+/* تسريع الواجهة: إيقاف الخلفيات الضبابية المتحركة والـ backdrop-filter والظلال الكبيرة فقط. أنيميشن الأزرار والتمييز ورجوع الحركات الصغيرة شغال. */
+.studio:before,.studio:after,.studio.pro:before,.studio.pro:after{display:none!important;animation:none!important;filter:none!important}
+.studio .panel,.studio .card,.studio .stage-wrap,.pro-top,.studio-top,.studio *{-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.studio .panel,.studio .card,.studio .stage-wrap,.studio .studio-top{box-shadow:none!important}
+.stage{contain:layout paint style}

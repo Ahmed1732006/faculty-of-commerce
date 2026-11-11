@@ -1,0 +1,1745 @@
+
+.poster .d7,.poster .d8{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;isolation:isolate}
+.poster .brand-line{display:flex;align-items:center;gap:15px;min-width:0}
+.poster .brand-line img{width:74px;height:74px;object-fit:contain;flex:0 0 auto;border-radius:50%;background:#fff;padding:4px}
+.poster .brand-line div{display:flex;flex-direction:column;gap:2px;min-width:0}
+.poster .brand-line strong{font-family:Amiri,serif;font-size:calc(27px * var(--k));line-height:1.15}
+.poster .brand-line span{font-size:calc(13px * var(--k));font-weight:700;letter-spacing:.04em;opacity:.78}
+.poster .d-prof-avatars{display:flex;align-items:center;flex:0 0 auto}
+.poster .d-prof-avatars .badge{width:calc(74px * var(--k));height:calc(74px * var(--k));object-fit:contain}
+.poster .d-prof-text{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
+.poster .d-prof-text small{font-size:calc(17px * var(--k));font-weight:700;opacity:.77}
+.poster .d-prof-text strong{font-size:calc(26px * var(--k));line-height:1.32;overflow-wrap:anywhere;font-weight:900}
+.poster .d-prof-text i{font-style:normal;opacity:.65}
+.poster .d7-title p,.poster .d8-title p{font-size:calc(35px * var(--k)) !important;line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d7-title .exam-tag,.poster .d8-title .exam-tag{font-size:.72em}
+.poster .d7-subject h2,.poster .d8-subject h2{width:100%;font-size:calc(62px * var(--k));line-height:1.22;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d7-meta,.poster .d8-meta{display:flex;flex-wrap:wrap;gap:calc(9px * var(--k));max-width:100%}
+.poster .meta-unit{display:flex;flex-direction:column;gap:2px;min-width:0;padding:calc(8px * var(--k)) calc(14px * var(--k));border-radius:12px}
+.poster .meta-unit small{font-size:calc(14px * var(--k));font-weight:700;opacity:.78}
+.poster .meta-unit strong{font-size:calc(18px * var(--k));font-weight:900;line-height:1.3;overflow-wrap:anywhere}
+.poster .d7-schedule,.poster .d8-schedule{display:flex;flex-wrap:wrap;gap:calc(12px * var(--k));min-width:0}
+.poster .schedule-unit{display:flex;align-items:center;gap:calc(11px * var(--k));min-width:0;padding:calc(12px * var(--k)) calc(17px * var(--k));border-radius:16px;flex:1 1 0}
+.poster .schedule-symbol{width:calc(48px * var(--k));height:calc(48px * var(--k));display:grid;place-items:center;flex:0 0 auto;border-radius:14px;font-family:Arial,sans-serif;font-size:calc(31px * var(--k));font-weight:800}
+.poster .schedule-unit>div{display:flex;flex-direction:column;min-width:0;gap:2px}
+.poster .schedule-unit small{font-size:calc(14px * var(--k));font-weight:700;opacity:.77}
+.poster .schedule-unit strong{font-size:calc(20px * var(--k));font-weight:900;line-height:1.32;overflow-wrap:anywhere}
+.poster .d7-prof,.poster .d8-prof{display:flex;align-items:center;gap:calc(14px * var(--k));min-width:0}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.poster .d7{background:radial-gradient(ellipse at 22% 36%,#17496B 0%,#0B203A 36%,#061427 78%);color:#EAFBFF}
+.poster .d7-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(68,206,230,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(68,206,230,.10) 1px,transparent 1px);background-size:48px 48px;mask-image:linear-gradient(90deg,#000,transparent 94%);opacity:.55}
+.poster .d7-orbit{position:absolute;border:2px solid rgba(71,229,245,.24);border-radius:50%;transform:rotate(-24deg);pointer-events:none}
+.poster .d7-orbit-a{width:730px;height:300px;left:-205px;top:245px}
+.poster .d7-orbit-b{width:620px;height:220px;left:-120px;top:300px;transform:rotate(36deg)}
+.poster .d7-head{position:absolute;top:36px;right:54px;left:54px;display:flex;align-items:center;justify-content:space-between;z-index:3}
+.poster .d7-brand img{width:70px;height:70px;background:#EDF9FC}
+.poster .d7-brand strong{color:#F0FCFF}
+.poster .d7-brand span{color:#A9D9E7}
+.poster .d7-live{display:flex;align-items:center;gap:10px;border:1px solid rgba(103,229,245,.45);border-radius:999px;padding:11px 18px;color:#9AEAF3;font:800 calc(12px * var(--k))/1 Arial,sans-serif;letter-spacing:.12em}
+.poster .d7-live i{width:9px;height:9px;border-radius:50%;background:#5CF3DC;box-shadow:0 0 13px #5CF3DC}
+.poster .d7-main{position:absolute;inset:145px 54px 250px;display:grid;grid-template-columns:1.08fr .84fr;gap:18px;align-items:center;z-index:2}
+.poster .d7-panel{padding:calc(30px * var(--k));border:2px solid rgba(111,230,247,.58);border-radius:30px;background:linear-gradient(145deg,rgba(30,110,155,.5),rgba(8,29,57,.78));box-shadow:inset 0 1px 0 rgba(235,255,255,.28),0 22px 55px rgba(0,0,0,.25),0 0 34px rgba(45,206,235,.14);display:flex;flex-direction:column;gap:calc(19px * var(--k));min-width:0}
+.poster .d7-panel-top{display:flex;justify-content:space-between;align-items:center;color:#93DDEB;font:800 calc(12px * var(--k))/1 Arial,sans-serif;letter-spacing:.14em}
+.poster .d7-panel-top b{font-size:calc(30px * var(--k));color:#66EAF2}
+.poster .d7-alert{font-size:calc(24px * var(--k));font-weight:900;color:#65F0F1}
+.poster .d7-title p{color:#F1FCFF}
+.poster .d7-title .exam-tag{color:#A6FAEE}
+.poster .d7-subject{padding:calc(15px * var(--k)) calc(20px * var(--k));border-radius:20px;background:linear-gradient(115deg,rgba(105,233,244,.20),rgba(21,93,150,.20));border:1px solid rgba(158,246,255,.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.22)}
+.poster .d7-subject h2{color:#E9FCFF}
+.poster .d7-meta .meta-unit{background:rgba(5,23,45,.5);border:1px solid rgba(111,230,247,.35);border-radius:10px}
+.poster .d7-meta .meta-unit strong{color:#B7F8F6}
+.poster .d7-object{position:relative;display:grid;place-items:center;min-width:0}
+.poster .d7-object img{width:100%;max-height:calc(440px * var(--k));object-fit:contain;filter:drop-shadow(0 0 28px rgba(46,218,241,.2))}
+.poster .d7-node{position:absolute;width:12px;height:12px;border-radius:50%;background:#BDFBFF;box-shadow:0 0 20px 6px rgba(84,237,255,.58)}
+.poster .d7-node-a{top:18%;right:20%}.poster .d7-node-b{bottom:21%;left:16%;background:#D9A7FF}
+.poster .d7-bottom{position:absolute;right:56px;left:56px;bottom:118px;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;gap:16px;z-index:3}
+.poster .d7-schedule .schedule-unit{background:rgba(8,28,51,.84);border:1px solid rgba(109,228,244,.42);color:#E8FBFF}
+.poster .d7-schedule .schedule-symbol{background:rgba(65,201,221,.18);color:#8CF6F1}
+.poster .d7-prof{padding:12px 16px;border:1px solid rgba(109,228,244,.42);border-radius:18px;background:rgba(8,28,51,.84)}
+.poster .d7-prof .d-prof-text small{color:#8EE4EC}.poster .d7-prof .d-prof-text strong{color:#F0FCFF}
+.poster .d7-foot{position:absolute;bottom:43px;right:56px;left:56px;display:flex;justify-content:space-between;color:#6BA8BB;font:800 calc(11px * var(--k))/1 Arial,sans-serif;letter-spacing:.14em}
+
+
+.poster .d8{background:radial-gradient(circle at 13% 16%,#D7C2A1 0%,#C0A98E 28%,#8B6F5D 100%);color:#292B36}
+.poster .d8:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,rgba(73,49,34,.045) 0 1px,transparent 1px 8px);opacity:.42}
+.poster .d8-paper-shadow{position:absolute;inset:48px 53px 44px 58px;background:#4B302A;transform:rotate(-1.1deg);box-shadow:0 24px 30px rgba(37,23,20,.35)}
+.poster .d8-sheet{position:absolute;inset:38px 65px 54px 45px;padding:calc(30px * var(--k)) calc(42px * var(--k));background:#F1E8D8;display:flex;flex-direction:column;gap:calc(15px * var(--k));clip-path:polygon(0 1%,3% 0,7% 1%,11% 0,16% 1%,21% 0,28% 1%,34% 0,42% 1%,49% 0,56% 1%,65% 0,72% 1%,81% 0,88% 1%,94% 0,100% 1%,99% 8%,100% 16%,99% 24%,100% 33%,99% 42%,100% 51%,99% 60%,100% 70%,99% 80%,100% 90%,99% 99%,92% 100%,85% 99%,77% 100%,68% 99%,60% 100%,51% 99%,43% 100%,35% 99%,27% 100%,19% 99%,10% 100%,1% 99%,0 90%,1% 82%,0 74%,1% 65%,0 55%,1% 45%,0 35%,1% 25%,0 15%)}
+.poster .d8-head{display:flex;align-items:center;justify-content:space-between;gap:16px;border-bottom:2px dashed #C2B39D;padding-bottom:calc(13px * var(--k))}
+.poster .d8-brand img{width:65px;height:65px;border-radius:5px;background:#fff}
+.poster .d8-brand strong{color:#283044}.poster .d8-brand span{color:#766A5D}
+.poster .d8-number{font:900 calc(46px * var(--k))/1 Arial,sans-serif;color:#B0443E;letter-spacing:-.08em}
+.poster .d8-intro{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.poster .d8-tape{background:#CBAD55;color:#27242A;padding:calc(8px * var(--k)) calc(24px * var(--k));font-size:calc(23px * var(--k));font-weight:900;transform:rotate(-1.7deg);box-shadow:2px 5px 0 rgba(97,73,43,.15)}
+.poster .d8-note{font:800 calc(12px * var(--k))/1 Arial,sans-serif;color:#A24A3D;letter-spacing:.14em}
+.poster .d8-title{padding-right:calc(17px * var(--k));border-right:5px solid #9B3338}
+.poster .d8-title p{color:#2B2D37}
+.poster .d8-subject{padding:calc(10px * var(--k)) 0;border-bottom:4px solid #B3483C;align-self:flex-start;max-width:100%}
+.poster .d8-subject h2{color:#242A3A}
+.poster .d8-lower{display:grid;grid-template-columns:.86fr 1.1fr;gap:calc(22px * var(--k));align-items:center;flex:1;min-height:0}
+.poster .d8-left-art{position:relative;display:grid;place-items:center;min-width:0}
+.poster .d8-left-art img{width:100%;max-height:calc(360px * var(--k));object-fit:contain;filter:drop-shadow(0 18px 15px rgba(66,42,31,.18))}
+.poster .d8-pin{position:absolute;top:10%;left:19%;width:25px;height:25px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#FF9C83,#B52E38 72%);box-shadow:0 5px 6px rgba(76,30,28,.25)}
+.poster .d8-details{display:flex;flex-direction:column;gap:calc(13px * var(--k));min-width:0}
+.poster .d8-meta .meta-unit{background:#E5D5BC;border-top:2px solid #BFB096;border-radius:4px 4px 12px 12px}
+.poster .d8-meta .meta-unit strong{color:#342D30}
+.poster .d8-schedule{display:flex;flex-direction:column}
+.poster .d8-schedule .schedule-unit{border-bottom:1px dashed #AD9A81;border-radius:0;padding:calc(8px * var(--k)) 0;color:#302B32}
+.poster .d8-schedule .schedule-symbol{background:#B0443E;color:#FFF2DF;border-radius:50%}
+.poster .d8-prof{padding:calc(10px * var(--k)) calc(12px * var(--k));background:#E0D1B9;border:1px solid #BDA98B;transform:rotate(-.4deg)}
+.poster .d8-prof .d-prof-text small{color:#91413D}.poster .d8-prof .d-prof-text strong{color:#2E2A31}
+.poster .d8-foot{display:flex;justify-content:space-between;border-top:2px dashed #C2B39D;padding-top:calc(10px * var(--k));font-size:calc(13px * var(--k));font-weight:900;color:#7E6A5B}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.studio .mini-7{background:radial-gradient(circle at 24% 42%,#1A6D91,#07162D 72%)}
+.studio .mini-7 i:nth-child(1){top:12%;right:12%;width:70%;height:28%;border:2px solid #63E5EF;background:rgba(50,210,235,.3)}
+.studio .mini-7 i:nth-child(2){top:48%;right:16%;width:66%;height:14%;background:#143F66;border:1px solid #8CF5FF}
+.studio .mini-7 i:nth-child(3){bottom:12%;left:12%;width:25%;height:25%;background:#6AC9E7;border-radius:50%}
+.studio .mini-8{background:#C3A789}
+.studio .mini-8 i:nth-child(1){top:8%;right:10%;width:78%;height:72%;background:#F1E8D8;border-radius:3px;transform:rotate(-4deg)}
+.studio .mini-8 i:nth-child(2){top:27%;right:18%;width:48%;height:15%;background:#B0443E;border-radius:2px;transform:rotate(-4deg)}
+.studio .mini-8 i:nth-child(3){bottom:11%;left:13%;width:29%;height:20%;background:#D4B45F;border-radius:2px;transform:rotate(7deg)}
+
+
+
+
+
+
+
+
+
+@media(max-width:640px){
+ .studio .designs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+
+
+
+.poster .d-prof-avatar{display:flex;align-items:center;flex:0 0 auto}
+.poster .d-prof-avatar .pbadges{display:flex;align-items:center}
+
+
+
+
+
+.poster .meta-unit{flex:1 1 calc(130px * var(--k));min-width:calc(120px * var(--k))}
+.poster .meta-unit small{white-space:nowrap}
+.poster .meta-unit strong{white-space:normal}
+
+
+
+
+
+
+
+
+
+
+
+
+.poster .d11{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;isolation:isolate;background:#211611;color:#261d19;font-family:"Cairo",sans-serif}
+.poster .d11-scene{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:0}
+.poster .d11-paper{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:1;pointer-events:none}
+.poster .d11-heading{position:absolute;top:135px;left:310px;right:310px;z-index:4;text-align:center;display:flex;flex-direction:column;align-items:center;gap:0}
+.poster .d11-announcement{font-family:Amiri,serif;font-weight:700;font-size:calc(76px * var(--k));line-height:1.08;color:#211817;text-shadow:0 2px 1px rgba(255,255,255,.25)}
+.poster .d11-red-underline{display:block;width:calc(330px * var(--k));height:calc(11px * var(--k));background:#9e2c2d;border-radius:100%;transform:rotate(-6deg);margin-top:calc(3px * var(--k));box-shadow:0 2px 1px rgba(90,20,20,.2)}
+.poster .d11-exam{font-size:calc(32px * var(--k));font-weight:900;line-height:1.2;margin-top:calc(22px * var(--k));color:#171313;overflow-wrap:anywhere}.poster .d11-exam-tag{font-size:.72em;color:#81514a;white-space:nowrap}
+.poster .d11-college-logo{position:absolute;top:150px;right:145px;z-index:5;width:calc(116px * var(--k));height:calc(138px * var(--k));display:grid;place-items:center;padding:calc(8px * var(--k));background:rgba(250,243,231,.92);border:calc(5px * var(--k)) solid #f3eadc;outline:1px solid rgba(99,64,40,.3);box-shadow:0 8px 18px rgba(62,36,19,.22);transform:rotate(2deg);border-radius:6px}
+.poster .d11-college-logo img{width:100%;height:100%;object-fit:contain;max-width:100%}
+.poster .d11-subject{position:absolute;top:355px;left:100px;right:100px;height:166px;z-index:4;display:flex;align-items:center;justify-content:center;padding:calc(15px * var(--k)) calc(40px * var(--k));background:url("../assets/images/design-11-brush.png") center/100% 100% no-repeat;filter:drop-shadow(0 6px 5px rgba(62,25,23,.17))}
+.poster .d11-subject h2{position:relative;width:100%;max-width:100%;text-align:center;color:#fff5e9;font-family:Amiri,serif;font-weight:700;line-height:1.14;overflow-wrap:anywhere;text-wrap:balance;text-shadow:0 2px 2px rgba(50,12,15,.32)}
+.poster .d11-professor{position:absolute;top:558px;left:166px;right:166px;height:190px;z-index:5}
+.poster .d11-professor:empty{display:none}
+.poster .d11-prof-details{display:flex;direction:rtl;align-items:center;gap:calc(22px * var(--k));width:100%;height:100%}
+.poster .d11-prof-details .d-prof-avatar{width:calc(145px * var(--k));height:calc(145px * var(--k));flex:0 0 calc(145px * var(--k));display:grid;place-items:center;padding:calc(10px * var(--k));background:#f7eedf;border:calc(8px * var(--k)) dotted #fffaf2;box-shadow:0 7px 17px rgba(68,42,24,.22);outline:1px solid rgba(96,63,39,.26);transform:rotate(1.2deg)}
+.poster .d11-prof-details .d-prof-avatar .badge{width:100%;height:100%;object-fit:contain;max-width:100%;background:transparent;filter:none}
+.poster .d11-prof-details .d-prof-text{flex:1;min-width:0;min-height:calc(105px * var(--k));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(4px * var(--k));padding:calc(12px * var(--k)) calc(15px * var(--k));background:linear-gradient(180deg,#f7eddd,#ebdbc2);clip-path:polygon(2% 5%,98% 0,100% 88%,97% 100%,1% 94%,0 12%);box-shadow:0 9px 16px rgba(70,43,24,.15);text-align:center}
+.poster .d11-prof-details .d-prof-text small{font-size:calc(18px * var(--k));font-weight:800;color:#6e5341;opacity:1}
+.poster .d11-prof-details .d-prof-text strong{font-family:Amiri,serif;font-size:calc(29px * var(--k));line-height:1.3;font-weight:700;color:#211916;white-space:normal;overflow-wrap:anywhere}
+.poster .d11-meta{position:absolute;top:754px;left:190px;right:190px;z-index:5;text-align:center;font-size:calc(14px * var(--k));font-weight:800;color:#785d48;white-space:normal}
+.poster .d11-info{position:absolute;top:780px;left:175px;right:175px;height:150px;z-index:6;display:flex;direction:ltr;align-items:stretch;border-top:calc(2px * var(--k)) solid rgba(111,80,58,.42);padding-top:calc(10px * var(--k))}
+.poster .d11-info-unit{direction:rtl;flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;gap:calc(2px * var(--k));padding:calc(4px * var(--k)) calc(8px * var(--k));color:#211a17}
+.poster .d11-info-unit+ .d11-info-unit{border-left:calc(2px * var(--k)) solid rgba(111,80,58,.42)}
+.poster .d11-info-unit svg{width:calc(48px * var(--k));height:calc(48px * var(--k));fill:none;stroke:#241d19;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round;margin-bottom:calc(2px * var(--k))}
+.poster .d11-info-unit small{font-size:calc(17px * var(--k));font-weight:900;line-height:1.2}
+.poster .d11-info-unit strong{font-size:calc(19px * var(--k));font-weight:900;line-height:1.15;white-space:normal}
+.poster .d11-envelope{position:absolute;left:0;right:0;bottom:0;height:265px;z-index:7;background:linear-gradient(148deg,#d6b58a 0%,#c7a276 44%,#a98258 100%);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%);filter:drop-shadow(0 -8px 10px rgba(72,43,22,.16));opacity:.98}
+.poster .d11-envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(28deg,rgba(255,255,255,.15),transparent 38%,rgba(92,56,29,.13) 100%);clip-path:polygon(0 0,50% 58%,100% 0,100% 100%,0 100%)}
+.poster .d11-wax{position:absolute;z-index:8;bottom:20px;left:50%;transform:translateX(-50%);width:calc(190px * var(--k));height:calc(190px * var(--k));object-fit:contain;filter:drop-shadow(0 7px 9px rgba(51,22,18,.32))}
+.poster .d11-pin{position:absolute;z-index:6;top:87px;left:calc(63%);width:calc(31px * var(--k));height:calc(48px * var(--k));border-radius:55% 55% 48% 48%;background:radial-gradient(circle at 33% 25%,#ff8b8a 0 12%,#b51e2d 28%,#710b18 78%);box-shadow:0 5px 8px rgba(53,20,18,.34);transform:rotate(17deg)}
+.poster .d11-pin:after{content:"";position:absolute;width:calc(9px * var(--k));height:calc(27px * var(--k));background:linear-gradient(90deg,#6d0a15,#d13c42,#6d0a15);bottom:calc(-18px * var(--k));left:50%;transform:translateX(-50%);border-radius:4px;box-shadow:1px 3px 3px rgba(40,20,10,.28)}
+.poster .d11-left-clip{position:absolute;z-index:5;top:270px;left:260px;width:calc(83px * var(--k));height:calc(36px * var(--k));border:calc(5px * var(--k)) solid #77716b;border-radius:999px;transform:rotate(-43deg);filter:drop-shadow(0 3px 3px rgba(52,31,20,.35));opacity:.96}
+.poster .d11-left-clip:after{content:"";position:absolute;inset:calc(5px * var(--k)) calc(11px * var(--k));border:calc(4px * var(--k)) solid #99918a;border-radius:999px}
+.poster .d11 .d-prof-avatar .pbadges{display:flex;align-items:center;justify-content:center;gap:3px;width:100%;height:100%}
+.poster .d11 .d-prof-avatar .pbadges .badge{width:49%;height:100%}
+
+
+.studio .mini-11{background:linear-gradient(135deg,#2b1c17 0 24%,#e6cfab 24% 82%,#ae8154 82%);border:1px solid #76543c}
+.studio .mini-11 i:nth-child(1){top:12%;right:16%;width:68%;height:22%;background:#ead9ba;border-radius:3px;transform:rotate(-3deg)}
+.studio .mini-11 i:nth-child(2){top:43%;right:24%;width:58%;height:16%;background:#922d36;transform:rotate(-3deg);border-radius:2px}
+.studio .mini-11 i:nth-child(3){bottom:10%;left:39%;width:25%;height:22%;background:#9e2730;border:3px solid #e8c6a2;border-radius:50%}
+
+
+.poster .d11-heading{top:118px;left:270px;right:275px}
+.poster .d11-announcement{font-size:calc(72px * var(--k));line-height:1.02}
+.poster .d11-red-underline{width:calc(310px * var(--k));height:calc(9px * var(--k));margin-top:calc(1px * var(--k))}
+.poster .d11-exam-row{display:flex;align-items:center;justify-content:center;gap:calc(17px * var(--k));width:100%;margin-top:calc(17px * var(--k));min-width:0}
+.poster .d11-exam-title{font-size:calc(30px * var(--k));line-height:1.2;font-weight:900;color:#201613;text-align:center;overflow-wrap:anywhere;min-width:0}
+.poster .d11-exam-tag{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;flex:0 0 auto;min-width:calc(140px * var(--k));min-height:calc(48px * var(--k));padding:calc(5px * var(--k)) calc(14px * var(--k));text-align:center;line-height:1.05;transform:rotate(-2deg);box-shadow:0 4px 7px rgba(58,30,20,.20);white-space:nowrap}
+.poster .d11-exam-tag small{font-family:Cairo,sans-serif;font-size:calc(10px * var(--k));font-weight:800;line-height:1.15}
+.poster .d11-exam-tag b{font-family:Arial,sans-serif;font-size:calc(21px * var(--k));font-weight:900;letter-spacing:.045em}
+.poster .d11-exam-quiz{color:#fff4e1;background:repeating-linear-gradient(135deg,#542329 0 8px,#642b31 8px 12px);border:calc(3px * var(--k)) dashed #e8cda6;outline:calc(2px * var(--k)) solid #6f3333;clip-path:polygon(5% 0,95% 0,100% 14%,97% 86%,91% 100%,7% 96%,0 82%,3% 16%)}
+.poster .d11-exam-quiz small{color:#f1d7b0}
+.poster .d11-exam-midterm{color:#fff7ec;background:linear-gradient(135deg,#9d1e2a,#6e101e);border:calc(3px * var(--k)) solid #e7b5a1;outline:calc(2px * var(--k)) dashed rgba(137,22,34,.8);box-shadow:0 5px 0 rgba(87,17,25,.17),0 8px 12px rgba(65,22,19,.20);transform:rotate(2deg);clip-path:polygon(3% 8%,13% 0,88% 3%,97% 0,100% 88%,90% 100%,9% 97%,0 88%)}
+.poster .d11-exam-midterm small{color:#ffe0ca}
+.poster .d11-exam-custom{color:#542b25;background:#ead9bb;border:2px solid #9d7552;outline:1px dashed #9d7552}
+.poster .d11-professor{top:540px;left:142px;right:142px;height:180px;overflow:visible}
+.poster .d11-prof-details{gap:calc(18px * var(--k));align-items:stretch}
+.poster .d11-prof-details .d-prof-avatar{width:calc(132px * var(--k));height:calc(132px * var(--k));align-self:center;flex:0 0 calc(132px * var(--k));padding:calc(9px * var(--k));border:calc(6px * var(--k)) dotted #fffaf2}
+.poster .d11-prof-details .d-prof-text{min-height:0;height:100%;padding:calc(9px * var(--k)) calc(18px * var(--k));gap:calc(3px * var(--k));overflow:visible}
+.poster .d11-prof-details .d-prof-text small{font-size:calc(16px * var(--k));line-height:1.15}
+.poster .d11-prof-list{width:100%;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(2px * var(--k));overflow:visible}
+.poster .d11-prof-name{position:relative;display:flex;align-items:center;justify-content:center;gap:calc(8px * var(--k));width:100%;min-width:0;max-width:100%;font-family:Amiri,serif;color:#211916;text-align:center;line-height:1.12;white-space:normal;overflow-wrap:anywhere;word-break:normal}
+.poster .d11-prof-name b{font-weight:800;min-width:0;max-width:100%;overflow-wrap:anywhere}
+.poster .d11-prof-name .d11-prof-dot{display:inline-block;width:calc(7px * var(--k));height:calc(7px * var(--k));flex:0 0 auto;border-radius:50%;background:#9b2530;box-shadow:0 0 0 2px rgba(155,37,48,.14)}
+.poster .d11-prof-list[data-count="1"] .d11-prof-name{font-size:calc(30px * var(--k))}
+.poster .d11-prof-list[data-count="2"] .d11-prof-name{font-size:calc(27px * var(--k))}
+.poster .d11-prof-list[data-count="3"] .d11-prof-name{font-size:calc(24px * var(--k))}
+.poster .d11-prof-list[data-count="4"] .d11-prof-name{font-size:calc(21px * var(--k))}
+.poster .d11-prof-list[data-count="4"] .d11-prof-name .d11-prof-dot{width:calc(6px * var(--k));height:calc(6px * var(--k))}
+.poster .d11-track-wrap{position:absolute;top:724px;left:128px;right:128px;height:112px;z-index:6;display:block}
+.poster .d11-track{position:absolute;top:calc(8px * var(--k));left:0;right:0;height:calc(76px * var(--k));display:flex;align-items:stretch;gap:calc(9px * var(--k));direction:rtl}
+.poster .d11-track-item{position:relative;display:flex;flex:1 1 0;min-width:0;flex-direction:column;justify-content:center;align-items:center;gap:calc(2px * var(--k));padding:calc(5px * var(--k)) calc(8px * var(--k));background:linear-gradient(180deg,#f8eedc 0%,#ecd9bb 100%);border:calc(2px * var(--k)) solid #b68b61;box-shadow:0 5px 8px rgba(70,42,26,.16);text-align:center;clip-path:polygon(2% 0,98% 0,100% 9%,98% 100%,2% 96%,0 7%)}
+.poster .d11-track-level,.poster .d11-track-section{flex:1 1 25%}
+.poster .d11-track-system{flex:1.55 1 50%}
+.poster .d11-track-item:before{content:"";position:absolute;top:0;left:12%;right:12%;height:calc(4px * var(--k));background:#8e2730;opacity:.85}
+.poster .d11-track-item small{font-size:calc(15px * var(--k));font-weight:900;line-height:1.1;color:#79513c;white-space:nowrap}
+.poster .d11-track-item strong{display:flex;align-items:center;justify-content:center;gap:calc(6px * var(--k));max-width:100%;font-size:calc(23px * var(--k));font-weight:900;line-height:1.12;color:#251a16;text-align:center;overflow-wrap:anywhere}
+.poster .d11-track-system strong{font-size:calc(21px * var(--k))}
+.poster .d11-track-item em{font-style:normal;flex:0 0 auto;font-family:Arial,sans-serif;font-size:.68em;font-weight:900;color:#a01f2c;background:#f7e4d0;border:1px solid #c99172;padding:2px 5px;border-radius:3px}
+.poster .d11-track-wrap.d11-has-special .d11-track{top:calc(34px * var(--k));height:calc(70px * var(--k))}
+.poster .d11-track-ribbon{position:absolute;z-index:2;top:0;left:50%;transform:translateX(-50%) rotate(-1deg);padding:calc(3px * var(--k)) calc(20px * var(--k));max-width:96%;background:#8f202b;color:#fff1df;border:calc(2px * var(--k)) solid #e5c69b;box-shadow:0 3px 6px rgba(60,24,20,.2);font-size:calc(13px * var(--k));font-weight:900;line-height:1.2;white-space:nowrap}
+.poster .d11-info{top:840px;left:150px;right:150px;height:92px;padding-top:calc(5px * var(--k));gap:calc(22px * var(--k));border-top:calc(2px * var(--k)) solid rgba(111,80,58,.50)}
+.poster .d11-info-unit{flex:1 1 0;flex-direction:column;justify-content:flex-start;gap:0;padding:calc(1px * var(--k)) calc(8px * var(--k));border:0!important}
+.poster .d11-info-unit svg{width:calc(36px * var(--k));height:calc(36px * var(--k));margin:0 0 calc(1px * var(--k));stroke:#2b1e18;stroke-width:3.2}
+.poster .d11-info-unit small{font-size:calc(14px * var(--k));line-height:1.05;color:#815238}
+.poster .d11-info-unit strong{font-size:calc(16px * var(--k));line-height:1.15;color:#211916;white-space:normal}
+.poster .d11-info-unit.d11-date{flex:1.35 1 0}
+.poster .d11-info-unit.d11-date strong{font-size:calc(17px * var(--k))}
+.poster .d11-envelope{z-index:7}
+.poster .d11-wax{z-index:8}
+
+
+
+.poster .d11-exam-row:empty{display:none}
+.poster .d11-exam-title-mode{min-width:calc(206px * var(--k));min-height:calc(66px * var(--k));padding:calc(8px * var(--k)) calc(22px * var(--k));transform:rotate(-1deg) scale(1.02)}
+.poster .d11-exam-title-mode small{font-size:calc(12px * var(--k))}
+.poster .d11-exam-title-mode b{font-size:calc(27px * var(--k));letter-spacing:.04em}
+.poster .d11-heading .d11-exam-row{margin-top:calc(15px * var(--k));min-height:calc(58px * var(--k))}
+.poster .d11-professor{top:530px;left:132px;right:132px;height:175px;overflow:visible}
+.poster .d11-prof-details{gap:calc(18px * var(--k));align-items:center}
+.poster .d11-prof-details .d-prof-avatar{width:calc(170px * var(--k));height:calc(170px * var(--k));flex:0 0 calc(170px * var(--k));padding:calc(8px * var(--k));border:calc(7px * var(--k)) dotted #fffaf2}
+.poster .d11-prof-details .d-prof-avatar>img.badge{width:92%;height:94%;object-fit:contain;transform:scale(1.08)}
+.poster .d11 .d-prof-avatar .pbadges{gap:calc(4px * var(--k));}
+.poster .d11 .d-prof-avatar .pbadges .badge{width:54%;height:95%;object-fit:contain;transform:scale(1.08)}
+.poster .d11-prof-details .d-prof-text{height:100%;min-height:0;padding:calc(8px * var(--k)) calc(16px * var(--k));gap:calc(3px * var(--k));overflow:visible}
+.poster .d11-prof-details .d-prof-text small{font-size:calc(17px * var(--k));line-height:1.15}
+.poster .d11-prof-list{gap:calc(1px * var(--k));}
+.poster .d11-prof-list[data-count="1"] .d11-prof-name{font-size:calc(31px * var(--k))}
+.poster .d11-prof-list[data-count="2"] .d11-prof-name{font-size:calc(27px * var(--k))}
+.poster .d11-prof-list[data-count="3"] .d11-prof-name{font-size:calc(24px * var(--k))}
+.poster .d11-prof-list[data-count="4"] .d11-prof-name{font-size:calc(21px * var(--k))}
+.poster .d11-track-wrap{top:700px;left:120px;right:120px;height:132px;z-index:6;display:block}
+.poster .d11-track-ribbon{position:absolute;z-index:3;top:0;left:5%;right:5%;transform:rotate(-.7deg);display:flex;align-items:center;justify-content:center;gap:calc(12px * var(--k));width:auto;max-width:none;min-height:calc(27px * var(--k));padding:calc(3px * var(--k)) calc(17px * var(--k));background:linear-gradient(100deg,#76202a,#9c3035 48%,#76202a);border:calc(2px * var(--k)) solid #dfbd95;box-shadow:0 3px 7px rgba(60,24,20,.2);font-size:calc(13px * var(--k));font-weight:900;line-height:1.25;color:#fff1df;white-space:nowrap}
+.poster .d11-track-ribbon>span{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.poster .d11-special-badge{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;padding:calc(2px * var(--k)) calc(9px * var(--k));border-radius:999px;border:calc(2px * var(--k)) solid #f1d89b;background:linear-gradient(180deg,#f4d88e,#d8a94f);color:#4a281d;font-size:.82em;line-height:1.1;box-shadow:0 1px 4px rgba(37,17,10,.22)}
+.poster .d11-track{top:calc(32px * var(--k));height:calc(68px * var(--k));gap:calc(11px * var(--k))}
+.poster .d11-track-item{border:calc(3px * var(--k)) solid #a87c54;background:linear-gradient(180deg,#fff5e5 0%,#ead5b2 100%);box-shadow:0 5px 10px rgba(70,42,26,.22),inset 0 0 0 1px rgba(255,255,255,.65)}
+.poster .d11-track-item small{font-size:calc(16px * var(--k));color:#774a37}
+.poster .d11-track-item strong{font-size:calc(26px * var(--k));line-height:1.1;text-shadow:0 1px 0 rgba(255,255,255,.55)}
+.poster .d11-track-system strong{font-size:calc(22px * var(--k))}
+.poster .d11-track-wrap.d11-has-special .d11-track{top:calc(32px * var(--k));height:calc(68px * var(--k))}
+.poster .d11-info{top:838px;left:140px;right:140px;height:96px;gap:calc(18px * var(--k));padding-top:calc(3px * var(--k));border-top:calc(2px * var(--k)) solid rgba(111,80,58,.54)}
+.poster .d11-info-unit{padding:calc(1px * var(--k)) calc(7px * var(--k));gap:calc(1px * var(--k))}
+.poster .d11-info-unit svg{width:calc(38px * var(--k));height:calc(38px * var(--k));margin:0 0 calc(1px * var(--k));stroke-width:3.3}
+.poster .d11-info-unit small{font-size:calc(16px * var(--k));line-height:1.08;color:#70452f}
+.poster .d11-info-unit strong{font-size:calc(18px * var(--k));line-height:1.18;color:#1b1512;font-weight:900;white-space:normal;text-shadow:0 1px 0 rgba(255,255,255,.45)}
+.poster .d11-info-unit.d11-date{flex:1.5 1 0}
+.poster .d11-info-unit.d11-date strong{font-size:calc(18px * var(--k));white-space:nowrap}
+.poster .d11-info-unit.d11-time strong{font-size:calc(19px * var(--k))}
+
+
+.poster .d11-professor{top:525px;height:calc(150px * var(--k))}
+.poster .d11-prof-details .d-prof-avatar{width:calc(150px * var(--k));height:calc(150px * var(--k));flex:0 0 calc(150px * var(--k))}
+.poster .d11-prof-details .d-prof-text{height:100%}
+.poster .d11-track-wrap{top:728px;height:130px}
+.poster .d11-track{top:calc(32px * var(--k));height:calc(68px * var(--k))}
+.poster .d11-track-wrap.d11-has-special .d11-track{top:calc(32px * var(--k));height:calc(68px * var(--k))}
+.poster .d11-info{top:864px;height:100px}
+.poster .d11-envelope{height:220px}
+.poster .d11-wax{width:calc(175px * var(--k));height:calc(175px * var(--k));bottom:6px}
+
+
+/* Imported exact styling for selected Design 6 */
+/* New poster directions — isolated from the original five templates. */
+.poster .d6{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;isolation:isolate}
+
+
+
+
+
+
+
+
+
+
+
+.poster .d6-title p{font-size:calc(35px * var(--k)) !important;line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d6-title .exam-tag{font-size:.72em}
+.poster .d6-subject h2{width:100%;font-size:calc(62px * var(--k));line-height:1.22;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d6-meta{display:flex;flex-wrap:wrap;gap:calc(9px * var(--k));max-width:100%}
+
+
+
+.poster .d6-schedule{display:flex;flex-wrap:wrap;gap:calc(12px * var(--k));min-width:0}
+
+
+
+
+
+.poster .d6-prof{display:flex;align-items:center;gap:calc(14px * var(--k));min-width:0}
+
+/* 06 — Swiss editorial grid / folded paper sculpture */
+.poster .d6{background:#EEECE5;color:#18233A}
+.poster .d6:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(24,35,58,.045) 1px,transparent 1px),linear-gradient(rgba(24,35,58,.045) 1px,transparent 1px);background-size:60px 60px;opacity:.65}
+.poster .d6-rail{position:absolute;inset:0 auto 0 0;width:calc(142px * var(--k));background:#172541;color:#F6F0E4;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:calc(40px * var(--k)) 10px;z-index:3}
+.poster .d6-rail-mark{font:800 calc(18px * var(--k))/1 Arial,sans-serif;letter-spacing:.12em;color:#E6B66D}
+.poster .d6-rail b{font:900 calc(72px * var(--k))/1 Arial,sans-serif;color:#F3D79F;writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:-.08em}
+.poster .d6-rail-vertical{font:700 calc(11px * var(--k))/1.1 Arial,sans-serif;writing-mode:vertical-rl;letter-spacing:.18em;opacity:.72}
+.poster .d6-rail img{width:calc(76px * var(--k));height:calc(76px * var(--k));object-fit:contain;background:#fff;border-radius:50%;padding:5px}
+.poster .d6-main{position:absolute;inset:0 calc(142px * var(--k)) 0 0;padding:calc(40px * var(--k)) calc(48px * var(--k)) calc(26px * var(--k));display:flex;flex-direction:column;gap:calc(18px * var(--k));z-index:2}
+.poster .d6-head{display:flex;justify-content:space-between;align-items:center;gap:18px;padding-bottom:calc(17px * var(--k));border-bottom:2px solid #172541}
+.poster .d6-brand img{display:none}
+.poster .d6-brand strong{color:#172541}
+.poster .d6-brand span{color:#526078}
+.poster .d6-issue{font:800 calc(13px * var(--k))/1.2 Arial,sans-serif;letter-spacing:.13em;color:#A6483D;white-space:nowrap}
+.poster .d6-layout{display:grid;grid-template-columns:1fr .88fr;align-items:center;gap:calc(20px * var(--k));flex:1;min-height:0}
+.poster .d6-copy{display:flex;flex-direction:column;align-items:flex-start;gap:calc(19px * var(--k));min-width:0;z-index:2}
+.poster .d6-kicker{display:flex;align-items:center;gap:10px;font-size:calc(19px * var(--k));font-weight:900;color:#A6483D}
+.poster .d6-kicker i{display:block;width:calc(36px * var(--k));height:4px;background:#E0A34B}
+.poster .d6-title{width:100%;padding-right:calc(17px * var(--k));border-right:5px solid #A6483D}
+.poster .d6-title p{color:#172541;font-weight:900}
+.poster .d6-subject{width:100%;padding:0 0 calc(16px * var(--k));border-bottom:3px solid #D9A04A}
+.poster .d6-subject h2{color:#172541}
+.poster .d6-meta{margin-top:2px}
+.poster .d6-meta .meta-unit{background:#DDE0D8;border:1px solid #C7CCC5;border-radius:4px}
+.poster .d6-meta .meta-unit strong{color:#1C2941}
+.poster .d6-art{position:relative;display:grid;place-items:center;min-width:0}
+.poster .d6-art img{display:block;width:100%;max-height:calc(420px * var(--k));object-fit:contain;filter:drop-shadow(0 22px 20px rgba(24,35,58,.15))}
+.poster .d6-art span{position:absolute;bottom:0;left:4%;font:800 calc(12px * var(--k))/1 Arial,sans-serif;letter-spacing:.16em;color:#A6483D}
+.poster .d6-schedule{padding-top:calc(10px * var(--k));border-top:1px solid #B8BDB8}
+.poster .d6-schedule .schedule-unit{background:#172541;color:#F8F3E8;border-radius:4px}
+.poster .d6-schedule .schedule-symbol{background:#E2B76F;color:#172541;border-radius:4px}
+.poster .d6-schedule .schedule-unit strong{color:#F8F3E8}
+.poster .d6-prof{padding:calc(10px * var(--k)) 0;border-top:1px solid #B8BDB8}
+.poster .d6-prof .d-prof-text small{color:#A6483D}
+.poster .d6-prof .d-prof-text strong{color:#172541}
+.poster .d6-foot{display:flex;align-items:center;gap:13px;font:800 calc(11px * var(--k))/1 Arial,sans-serif;letter-spacing:.13em;color:#697488}
+.poster .d6-foot i{height:1px;flex:1;background:#B8BDB8}
+
+/* 07 — luminous glass / information HUD */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 08 — hand-built paper collage / torn editorial sheet */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 09 — cinematic dark academic still / brass hourglass */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 10 — playful 3D geometry / modern lilac palette */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Selector previews for 06–10; the application controls remain unchanged. */
+.studio .mini-6{background:#282047 url("../assets/images/announcement-scene.webp") center/cover no-repeat}
+.studio .mini-6 i:nth-child(1){top:19%;right:11%;width:53%;height:20%;background:#78337A;clip-path:polygon(2% 12%,97% 2%,100% 92%,0 100%)}
+.studio .mini-6 i:nth-child(2){top:48%;right:13%;width:48%;height:12%;background:#211A31;border-bottom:3px solid #DCA83F}
+.studio .mini-6 i:nth-child(3){bottom:10%;right:11%;width:54%;height:15%;background:#604887;border-radius:5px}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Fine-fit refinements for the compact square composition. */
+.poster .d6-layout{grid-template-columns:1fr .72fr}
+.poster .d6-copy{gap:calc(13px * var(--k))}
+
+
+/* The editorial rail occupies the physical left edge; reserve it rather than overlaying content. */
+.poster .d6-main{inset:0 0 0 calc(142px * var(--k))}
+.poster .d6-layout{flex:0 0 calc(370px * var(--k))}
+.poster .d6-copy>*{flex-shrink:0}
+.poster .d6-head,.poster .d6-schedule,.poster .d6-prof,.poster .d6-foot{flex-shrink:0}
+
+
+
+.poster .d6-meta{flex-wrap:nowrap;gap:calc(5px * var(--k))}
+.poster .d6-meta .meta-unit{flex:1 1 0;min-width:0;padding:calc(6px * var(--k)) calc(8px * var(--k));border-radius:3px}
+.poster .d6-meta .meta-unit small{font-size:calc(12px * var(--k))}
+.poster .d6-meta .meta-unit strong{font-size:calc(15px * var(--k));line-height:1.25}
+
+
+
+
+
+
+
+/* 06 — photographic spiral-notebook announcement, with editable HTML copy */
+.poster .d6{
+  background:#241b40 url("../assets/images/announcement-scene.webp") center center / 100% 100% no-repeat;
+  color:#171528;border:2px solid rgba(238,224,255,.55);border-radius:34px;
+  box-shadow:inset 0 0 0 1px rgba(25,15,49,.25);
+}
+.poster .d6:before{content:none!important}
+.poster .d6:after{content:"";position:absolute;inset:0;border-radius:32px;pointer-events:none;box-shadow:inset 0 0 52px rgba(25,10,54,.12),inset 0 0 0 2px rgba(255,255,255,.12)}
+.poster .d6-header{position:absolute;top:198px;left:405px;right:86px;height:122px;display:flex;align-items:center;justify-content:center;gap:18px;z-index:2;direction:rtl}
+.poster .d6-college-mark{width:86px;height:86px;flex:0 0 auto;display:grid;place-items:center;border-radius:50%;background:rgba(255,255,255,.92);border:4px solid #d8c8ec;box-shadow:0 5px 18px rgba(31,17,55,.28);padding:6px}
+.poster .d6-college-mark img{width:100%;height:100%;object-fit:contain;border-radius:50%}
+.poster .d6-announcement{position:relative;width:470px;min-height:104px;display:flex;align-items:center;justify-content:center;gap:16px;padding:12px 28px;color:#fff8ff;background:linear-gradient(105deg,#6b2a75,#8b3d83 54%,#65266f);clip-path:polygon(1% 7%,5% 3%,10% 5%,15% 1%,22% 5%,28% 2%,36% 6%,43% 2%,50% 5%,57% 1%,64% 5%,72% 2%,79% 5%,86% 1%,93% 5%,99% 2%,98% 94%,93% 97%,86% 94%,79% 99%,70% 95%,63% 98%,55% 94%,47% 99%,38% 95%,29% 98%,20% 94%,12% 98%,5% 94%);filter:drop-shadow(0 8px 9px rgba(48,18,68,.22));font-size:clamp(43px,calc(43px * var(--k)),58px);font-weight:900;line-height:1.2;text-align:center}
+.poster .d6-announcement span{white-space:nowrap}
+.poster .d6-announcement svg{width:calc(52px * var(--k));height:calc(52px * var(--k));flex:0 0 auto;fill:none;stroke:#fff7ff;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
+.poster .d6-copy{position:absolute;top:352px;left:418px;right:126px;height:355px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(11px * var(--k));z-index:2;text-align:center;direction:rtl;min-width:0}
+.poster .d6-context{font-size:clamp(33px,calc(33px * var(--k)),45px);font-weight:900;color:#242033;line-height:1.15}
+.poster .d6-subject{width:100%;display:flex;justify-content:center;align-items:center;min-width:0;padding:0 8px}
+.poster .d6-subject h2{width:100%;color:#191629;font-family:"Amiri",serif;font-weight:900;text-shadow:0 1px 0 rgba(255,255,255,.45);line-height:1.18;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d6-exam-line{max-width:100%;font-size:calc(20px * var(--k));font-weight:800;color:#575166;line-height:1.25;overflow-wrap:anywhere}
+.poster .d6-exam-line bdi{color:#6f2c78;font-weight:900}
+.poster .d6-gold-underline{display:block;width:calc(260px * var(--k));height:calc(12px * var(--k));margin-top:calc(2px * var(--k));border-radius:90% 15% 75% 20%;background:linear-gradient(90deg,#e3a82c,#f0c34d 55%,rgba(230,170,49,.15));transform:rotate(-3deg);box-shadow:0 2px 1px rgba(179,119,21,.13)}
+.poster .d6-prof{position:absolute;top:735px;left:390px;right:133px;height:105px;display:flex;align-items:center;justify-content:flex-start;padding:10px 112px 10px 24px;border-radius:30px 26px 26px 30px;background:linear-gradient(100deg,#4a367b,#60428d 56%,#443172);box-shadow:0 10px 22px rgba(42,24,69,.22);z-index:3;direction:rtl;min-width:0}
+.poster .d6-prof-copy{display:flex;flex-direction:column;gap:1px;min-width:0;flex:1;text-align:center;color:#fff}
+.poster .d6-prof-copy small{font-size:clamp(17px,calc(17px * var(--k)),24px);font-weight:800;color:#e8def5;opacity:.9}
+.poster .d6-prof-copy strong{font-size:clamp(29px,calc(29px * var(--k)),39px);font-weight:900;line-height:1.25;color:#fff;overflow-wrap:anywhere}
+.poster .d6-prof-copy i{font-style:normal;color:#e9d5ff;padding:0 4px}
+.poster .d6-prof-avatar{position:absolute;right:-22px;top:50%;transform:translateY(-50%);width:clamp(138px,calc(138px * var(--k)),190px);height:clamp(138px,calc(138px * var(--k)),190px);border-radius:50%;padding:7px;background:linear-gradient(145deg,#fff,#d7cbe7);border:3px solid rgba(255,255,255,.9);box-shadow:0 6px 16px rgba(35,22,54,.35)}
+.poster .d6-prof-avatar svg{display:block;width:100%;height:100%;border-radius:50%;background:#f4f0fa}
+.poster .d6-schedule{position:absolute;left:355px;right:88px;bottom:145px;min-height:192px;display:grid;grid-template-columns:repeat(var(--d6-columns,3),minmax(0,1fr));align-items:stretch;border:2px solid rgba(117,94,142,.3);border-radius:12px;background:rgba(255,255,255,.18);box-shadow:0 3px 14px rgba(66,43,80,.06);z-index:2;direction:rtl;overflow:hidden}
+.poster .d6-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(4px * var(--k));min-width:0;padding:calc(9px * var(--k)) calc(7px * var(--k));text-align:center;color:#1e1a2c}
+.poster .d6-cell:not(:last-child){border-left:2px solid rgba(117,94,142,.32)}
+.poster .d6-cell svg{width:clamp(51px,calc(51px * var(--k)),68px);height:clamp(51px,calc(51px * var(--k)),68px);fill:none;stroke:#19162a;stroke-width:3.3;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.poster .d6-cell small{font-size:clamp(21px,calc(21px * var(--k)),28px);font-weight:800;color:#332d41;line-height:1.15}
+.poster .d6-cell strong{font-size:clamp(25px,calc(25px * var(--k)),32px);font-weight:900;color:#171426;line-height:1.25;overflow-wrap:anywhere;max-width:100%}
+.poster .d6-cell .d6-day{font-size:clamp(20px,calc(20px * var(--k)),26px);font-weight:800;color:#352d43;line-height:1.2}
+.poster .d6-cell em{font-style:normal;font-size:clamp(14px,calc(14px * var(--k)),18px);font-weight:800;color:#625772;line-height:1.15}
+
+/* The creative name lives in the selector only; no template index is stamped on the artwork. */
+
+
+
+
+/* DESIGN 06 — contained professor portraits and compact academic details.
+   These rules intentionally keep the original poster coordinates and grid geometry. */
+.poster .d6-exam-line{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:calc(9px * var(--k));width:100%;max-width:100%;font-size:calc(20px * var(--k));font-weight:800;line-height:1.2;color:#575166;text-align:center}
+.poster .d6-exam-title{display:inline-block;max-width:100%;overflow-wrap:anywhere}
+.poster .d6-exam-tag{display:inline-flex;align-items:center;justify-content:center;min-height:calc(34px * var(--k));padding:calc(3px * var(--k)) calc(13px * var(--k));border-radius:999px;background:linear-gradient(135deg,#67408f,#43236f);border:1.5px solid rgba(255,255,255,.9);box-shadow:0 3px 8px rgba(58,32,87,.22);color:#fff!important;font-size:calc(18px * var(--k));font-weight:900;white-space:nowrap}
+.poster .d6-exam-tag.d6-exam-midterm{background:linear-gradient(135deg,#c52d42,#8e182b);border-color:#ffe1e3;box-shadow:0 3px 9px rgba(144,24,43,.28)}
+.poster .d6-exam-tag.d6-exam-quiz{background:linear-gradient(135deg,#70429a,#48266f);border-color:#eadbff}
+.poster .d6-exam-tag.d6-exam-custom{background:linear-gradient(135deg,#176a78,#10434f);border-color:#d4f4f6}
+
+/* Academic information stays inside the original first schedule column. */
+.poster .d6-cell.d6-academic-cell{justify-content:center;gap:calc(5px * var(--k));padding:calc(8px * var(--k)) calc(7px * var(--k));background:linear-gradient(180deg,rgba(255,255,255,.36),rgba(236,226,250,.22))}
+.poster .d6-academic-list{display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:calc(5px * var(--k));width:100%;min-width:0}
+.poster .d6-data-chip{display:flex;align-items:center;justify-content:center;gap:calc(6px * var(--k));width:100%;min-width:0;padding:calc(3px * var(--k)) calc(6px * var(--k));border-radius:calc(8px * var(--k));line-height:1.05;white-space:nowrap}
+.poster .d6-data-chip small{font-size:calc(13px * var(--k));font-weight:800;color:inherit;opacity:.86}
+.poster .d6-data-chip strong{font-size:calc(16px * var(--k));font-weight:900;color:inherit;line-height:1.1;white-space:nowrap}
+.poster .d6-level-chip{background:linear-gradient(90deg,#f7edcf,#ead79f);border:1px solid #d1b768;color:#4e3b16}
+.poster .d6-section-chip{background:linear-gradient(90deg,#eee5fb,#d9c9f1);border:1px solid #baa2dc;color:#4d2d78}
+.poster .d6-system-chip{background:linear-gradient(90deg,#e1f0f1,#c9e4e5);border:1px solid #9fcbd0;color:#15525c}
+.poster .d6-bis-chip{background:linear-gradient(90deg,#e7ebf8,#d3daf1);border:1px solid #aeb9dd;color:#283d78}
+.poster .d6-special-tag{display:inline-flex;align-items:center;justify-content:center;align-self:center;margin-bottom:calc(1px * var(--k));padding:calc(3px * var(--k)) calc(10px * var(--k));border-radius:999px;background:linear-gradient(135deg,#faedb8,#d5a63c);border:1px solid #9d7225;color:#604515;font-size:calc(12px * var(--k));font-weight:900;line-height:1.05;box-shadow:0 2px 6px rgba(146,103,26,.2);white-space:nowrap}
+.poster .d6-cell.d6-academic-cell.is-special{background:linear-gradient(180deg,rgba(255,249,223,.55),rgba(255,241,191,.28));box-shadow:inset 0 0 0 2px rgba(213,165,55,.35)}
+
+/* Portraits sit inside the existing purple faculty bar, never over the schedule. */
+.poster .d6-prof{padding-right:calc(var(--d6-prof-reserved,112px) * var(--k))}
+.poster .d6-prof-copy{min-width:0;width:100%;align-items:center;justify-content:center;text-align:center}
+.poster .d6-prof-copy small{font-size:calc(15px * var(--k));line-height:1.1}
+.poster .d6-prof-copy strong.d6-prof-names{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;width:100%;max-height:none;overflow:visible;font-size:calc(var(--d6-name-size,25) * var(--k));line-height:1.08;white-space:normal}
+.poster .d6-prof-names span{display:block;max-width:100%;white-space:normal;overflow-wrap:anywhere;text-align:center}
+.poster .d6-prof-avatars{position:absolute;right:calc(9px * var(--k));top:50%;transform:translateY(-50%);display:flex;align-items:center;justify-content:center;gap:calc(var(--d6-prof-gap,5) * var(--k));max-width:calc(220px * var(--k));z-index:2}
+.poster .d6-prof-portrait{display:block;width:calc(var(--d6-avatar-size,82) * var(--k));height:calc(var(--d6-avatar-size,82) * var(--k));flex:0 0 auto;object-fit:contain;border-radius:50%;padding:2px;background:linear-gradient(145deg,#fff,#e7dcf5);border:2px solid rgba(255,255,255,.96);box-shadow:0 3px 8px rgba(23,14,43,.27)}
+
+
+/* DESIGN 06 — use the empty ruled-paper space for larger academic chips.
+   The notebook art, title block, professor row and footer time/date remain in their original lanes. */
+.poster .d6-academic-strip{
+  position:absolute;top:650px;left:355px;right:88px;height:72px;
+  display:flex;align-items:center;justify-content:center;
+  padding:0 calc(5px * var(--k));z-index:4;direction:rtl;min-width:0;
+}
+.poster .d6-academic-list{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(0,1fr));align-items:stretch;
+  gap:calc(10px * var(--k));width:100%;height:100%;min-width:0;
+}
+.poster .d6-data-chip{
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  gap:calc(2px * var(--k));min-width:0;height:100%;padding:calc(5px * var(--k)) calc(8px * var(--k));
+  border-radius:calc(13px * var(--k));line-height:1.08;white-space:normal;
+  box-shadow:0 4px 9px rgba(33,20,52,.10),inset 0 1px 0 rgba(255,255,255,.88);
+}
+.poster .d6-data-chip small{font-size:calc(17px * var(--k));font-weight:900;line-height:1.05;color:inherit;opacity:.9}
+.poster .d6-data-chip strong{font-size:calc(21px * var(--k));font-weight:900;line-height:1.1;color:inherit;text-align:center;overflow-wrap:anywhere}
+.poster .d6-level-chip{background:linear-gradient(135deg,#fff3cf,#ead49b);border:1.5px solid #d1ae54;color:#594217}
+.poster .d6-section-chip{background:linear-gradient(135deg,#f2eaff,#d8c5f3);border:1.5px solid #b99bdc;color:#4b2b78}
+.poster .d6-system-chip{background:linear-gradient(135deg,#e8f7f7,#c3e2e5);border:1.5px solid #8fc4ca;color:#15515c}
+.poster .d6-bis-chip{background:linear-gradient(135deg,#e8edff,#cbd7f5);border:1.5px solid #9eadd9;color:#283d78}
+.poster .d6-academic-strip.is-special{padding-top:calc(18px * var(--k))}
+.poster .d6-special-tag{
+  position:absolute;top:0;left:50%;transform:translateX(-50%);
+  display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;
+  padding:calc(4px * var(--k)) calc(14px * var(--k));border-radius:999px;
+  background:linear-gradient(135deg,#fff0ad,#d5a33a);border:1.5px solid #966b20;
+  color:#604515;font-size:calc(15px * var(--k));font-weight:900;line-height:1.05;
+  box-shadow:0 3px 9px rgba(113,76,18,.22);z-index:2;
+}
+.poster .d6-prof{top:735px;height:128px}
+.poster .d6-prof-copy{gap:calc(3px * var(--k))}
+.poster .d6-prof-copy small{font-size:calc(16px * var(--k));font-weight:900;line-height:1.08}
+.poster .d6-prof-copy strong.d6-prof-names{
+  max-height:none;overflow:visible;font-size:calc(var(--d6-name-size,25) * var(--k));
+  line-height:1.1;font-weight:900;letter-spacing:0;gap:calc(1px * var(--k));
+}
+.poster .d6-prof-names span{white-space:normal;overflow-wrap:anywhere;line-height:1.1}
+.poster .d6-prof-avatars{gap:calc(var(--d6-prof-gap,5) * var(--k))}
+.poster .d6-prof-portrait{width:calc(var(--d6-avatar-size,82) * var(--k));height:calc(var(--d6-avatar-size,82) * var(--k))}
+.poster .d6-schedule{bottom:120px;min-height:220px}
+.poster .d6-schedule[style*="--d6-columns:2"]{grid-template-columns:repeat(2,minmax(0,1fr))}
+
+/* DESIGN 06 — final vertical rhythm correction.
+   Move the subject block into the unused ruled-paper area and lift all lower
+   information bands together so third-year labels never collide with faculty names. */
+.poster .d6-copy{
+  top:270px;
+  height:300px;
+  justify-content:center;
+  gap:calc(9px * var(--k));
+}
+.poster .d6-academic-strip{
+  top:590px;
+  height:72px;
+}
+.poster .d6-prof{
+  top:675px;
+  height:128px;
+}
+.poster .d6-schedule{
+  bottom:165px;
+  min-height:220px;
+}
+
+/* DESIGN 06 — special third-year route clearance.
+   Lift only the special academic strip so its gold tag has its own space;
+   keep the chips aligned with the regular layout and clear of professor names. */
+.poster .d6-academic-strip.is-special{top:572px}
+/* Lift only the gold special-route badge; keep academic cards and professor row fixed. */
+.poster .d6-academic-strip.is-special > .d6-special-tag{top:calc(-12px * var(--k))}
+
+
+/* DESIGN 06 — export-safe academic chip row.
+   Use a fixed, bounded lane rather than auto-fit tracks so Chrome captures
+   the three academic cards inside the square artwork in both preview and export. */
+.poster .d6-academic-strip{
+  left:355px;
+  right:auto;
+  width:calc(100% - 443px);
+  max-width:calc(100% - 443px);
+  box-sizing:border-box;
+  min-width:0;
+}
+.poster .d6-academic-list{
+  display:flex;
+  flex-direction:row;
+  direction:rtl;
+  align-items:stretch;
+  justify-content:stretch;
+  gap:calc(10px * var(--k));
+  width:100%;
+  min-width:0;
+  max-width:100%;
+  overflow:hidden;
+}
+.poster .d6-data-chip{
+  flex:1 1 0;
+  width:0;
+  min-width:0;
+  max-width:100%;
+  overflow:hidden;
+}
+.poster .d6-data-chip small,.poster .d6-data-chip strong{
+  max-width:100%;
+  text-align:center;
+  overflow-wrap:anywhere;
+  word-break:normal;
+}
+
+/* DESIGN 06 — export readability: keep Arabic values fully inside the cards. */
+.poster .d6-academic-strip{
+  top:580px;
+  height:84px;
+}
+.poster .d6-academic-strip.is-special{
+  top:562px;
+  padding-top:0 !important;
+}
+.poster .d6-academic-list{
+  height:100%;
+  overflow:visible;
+  align-items:stretch;
+}
+.poster .d6-data-chip{
+  height:100%;
+  min-height:0;
+  padding:calc(6px * var(--k)) calc(8px * var(--k));
+  gap:calc(4px * var(--k));
+  overflow:visible;
+}
+.poster .d6-data-chip small{
+  font-size:calc(17px * var(--k));
+  line-height:1.22;
+  flex:0 0 auto;
+}
+.poster .d6-data-chip strong{
+  font-size:calc(21px * var(--k));
+  line-height:1.22;
+  flex:0 0 auto;
+}
+.poster .d6-special-tag{
+  top:calc(-36px * var(--k)) !important;
+  padding:calc(5px * var(--k)) calc(16px * var(--k));
+  min-height:calc(27px * var(--k));
+  font-size:calc(17px * var(--k));
+  line-height:1.18;
+  z-index:5;
+}
+.poster .d6-exam-line{
+  font-size:calc(22px * var(--k));
+  gap:calc(11px * var(--k));
+}
+.poster .d6-exam-tag{
+  min-height:calc(46px * var(--k));
+  padding:calc(6px * var(--k)) calc(19px * var(--k));
+  font-size:calc(24px * var(--k));
+  line-height:1.12;
+}
+
+
+/* Imported exact styling for selected Design 9 */
+/* New poster directions — isolated from the original five templates. */
+.poster .d9{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;isolation:isolate}
+
+
+
+
+
+
+
+
+
+
+
+.poster .d9-title p{font-size:calc(35px * var(--k)) !important;line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d9-title .exam-tag{font-size:.72em}
+.poster .d9-subject h2{width:100%;font-size:calc(62px * var(--k));line-height:1.22;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d9-meta{display:flex;flex-wrap:wrap;gap:calc(9px * var(--k));max-width:100%}
+
+
+
+.poster .d9-schedule{display:flex;flex-wrap:wrap;gap:calc(12px * var(--k));min-width:0}
+
+
+
+
+
+.poster .d9-prof{display:flex;align-items:center;gap:calc(14px * var(--k));min-width:0}
+
+/* 06 — Swiss editorial grid / folded paper sculpture */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 07 — luminous glass / information HUD */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 08 — hand-built paper collage / torn editorial sheet */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 09 — cinematic dark academic still / brass hourglass */
+.poster .d9{background:radial-gradient(ellipse at 52% 36%,#34423D 0%,#14201F 43%,#091216 100%);color:#F8E9C9}
+.poster .d9-backlight{position:absolute;width:900px;height:900px;top:-330px;left:50%;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle,rgba(230,175,95,.25),rgba(230,175,95,.04) 45%,transparent 72%)}
+.poster .d9-arch{position:absolute;left:52px;right:52px;top:36px;bottom:38px;border:1px solid rgba(223,180,112,.34);border-radius:310px 310px 16px 16px;box-shadow:inset 0 0 0 9px rgba(230,194,137,.025),0 0 36px rgba(218,156,78,.08)}
+.poster .d9-head{position:absolute;top:55px;right:84px;left:84px;display:flex;justify-content:space-between;align-items:center;z-index:4}
+.poster .d9-brand img{background:#F6EAD5;width:72px;height:72px}
+.poster .d9-brand strong{color:#F8E7C8}.poster .d9-brand span{color:#C6B18D}
+.poster .d9-head>span{font:800 calc(12px * var(--k))/1 Arial,sans-serif;letter-spacing:.13em;color:#C29B65;display:flex;align-items:center;gap:16px}
+.poster .d9-head>span b{font-size:calc(40px * var(--k));font-weight:500;color:#E8C98D}
+.poster .d9-scene{position:absolute;top:155px;right:86px;left:86px;bottom:250px;display:grid;grid-template-columns:.7fr 1fr;align-items:center;gap:30px;z-index:2}
+.poster .d9-campus{position:relative;align-self:center;transform:rotate(-3deg);border:8px solid #9A7448;box-shadow:0 14px 35px rgba(0,0,0,.38);height:calc(270px * var(--k));min-width:0}
+.poster .d9-campus:before{content:"";position:absolute;inset:6px;border:1px solid rgba(255,230,183,.5);z-index:1;pointer-events:none}
+.poster .d9-campus img{width:100%;height:100%;object-fit:cover;filter:sepia(.32) saturate(.68) brightness(.72)}
+.poster .d9-campus span{position:absolute;bottom:0;right:0;left:0;padding:8px;background:rgba(15,23,22,.72);text-align:center;font:800 calc(10px * var(--k))/1 Arial,sans-serif;letter-spacing:.14em;color:#E9D1A5}
+.poster .d9-copy{display:flex;flex-direction:column;align-items:flex-start;gap:calc(18px * var(--k));min-width:0;z-index:2}
+.poster .d9-kicker{display:flex;align-items:center;gap:10px;color:#DDBA7B;font-size:calc(20px * var(--k));font-weight:800}
+.poster .d9-kicker i{width:40px;height:1px;background:#DDBA7B}
+.poster .d9-title{width:100%}.poster .d9-title p{color:#FAE9C8;text-shadow:0 5px 18px rgba(0,0,0,.4)}
+.poster .d9-title .exam-tag{color:#E4B96F}
+.poster .d9-subject{width:100%;padding:calc(13px * var(--k)) calc(18px * var(--k));background:linear-gradient(110deg,#DDBB7D,#8A613B);border:1px solid #F5DCA8;box-shadow:0 8px 26px rgba(0,0,0,.22)}
+.poster .d9-subject h2{color:#1B211E}
+.poster .d9-meta .meta-unit{background:rgba(4,13,15,.48);border:1px solid rgba(226,185,119,.48)}
+.poster .d9-meta .meta-unit strong{color:#F4D9A2}
+.poster .d9-object{position:absolute;bottom:-70px;left:-30px;width:calc(440px * var(--k));height:calc(400px * var(--k));object-fit:contain;opacity:.82;z-index:1;pointer-events:none}
+.poster .d9-footline{position:absolute;left:80px;right:80px;bottom:235px;height:1px;background:linear-gradient(90deg,transparent,#BE9256,transparent)}
+.poster .d9-bottom{position:absolute;bottom:90px;right:86px;left:86px;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:18px;z-index:3}
+.poster .d9-schedule .schedule-unit{background:rgba(7,16,18,.66);border:1px solid rgba(210,165,103,.48);color:#F8E8C8}
+.poster .d9-schedule .schedule-symbol{background:#A97742;color:#FFF1D4}
+.poster .d9-prof{padding:calc(12px * var(--k));border:1px solid rgba(210,165,103,.5);background:rgba(8,18,19,.76)}
+.poster .d9-prof .d-prof-text small{color:#DDBA7B}.poster .d9-prof .d-prof-text strong{color:#F8E8C8}
+.poster .d9-footer{position:absolute;bottom:51px;right:85px;left:85px;display:flex;justify-content:space-between;color:#A8895C;font:800 calc(11px * var(--k))/1 Arial,sans-serif;letter-spacing:.13em}
+
+/* 10 — playful 3D geometry / modern lilac palette */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Selector previews for 06–10; the application controls remain unchanged. */
+
+
+
+
+
+
+
+
+
+
+
+
+.studio .mini-9{background:radial-gradient(circle at 50% 30%,#6C5A3F,#101B1B 75%)}
+.studio .mini-9 i:nth-child(1){top:12%;left:36%;width:28%;height:42%;background:linear-gradient(90deg,#8D603B,#E7C88C,#765035);border-radius:35% 35% 20% 20%}
+.studio .mini-9 i:nth-child(2){bottom:16%;right:14%;width:63%;height:14%;background:#D9B77B;border-radius:2px}
+.studio .mini-9 i:nth-child(3){bottom:10%;left:10%;width:30%;height:30%;background:#263B36;border:1px solid #CBA66D;border-radius:50%}
+
+
+
+
+
+
+/* Fine-fit refinements for the compact square composition. */
+
+
+
+
+/* The editorial rail occupies the physical left edge; reserve it rather than overlaying content. */
+
+
+
+
+
+
+
+
+
+
+
+.poster .d9-copy{z-index:5}
+.poster .d9-meta{position:relative;z-index:6}
+.poster .d9-meta .meta-unit{background:#12201F;border-color:rgba(226,185,119,.7)}
+.poster .d9-object{left:-90px;bottom:-105px;width:calc(385px * var(--k));height:calc(350px * var(--k))}
+.poster .d9-schedule{flex-wrap:nowrap;gap:calc(6px * var(--k))}
+.poster .d9-schedule .schedule-unit{flex:1 1 0;min-width:0;padding-inline:calc(9px * var(--k))}
+
+/* Avoid inheriting the former cinematic Design 9 styling. */
+.studio .mini-9{background:linear-gradient(135deg,#322340,#9a79a0 48%,#f2e8db 49% 100%);border:1px solid #987ba6}
+.studio .mini-9 i:nth-child(1){top:10%;left:14%;width:72%;height:76%;background:#f3e8db;border:2px solid #d2bda9;border-radius:5px;box-shadow:-6px 0 #4d354f}
+.studio .mini-9 i:nth-child(2){top:31%;right:21%;width:48%;height:16%;background:#f0b51d;clip-path:polygon(5% 5%,95% 0,100% 85%,0 100%)}
+.studio .mini-9 i:nth-child(3){bottom:14%;right:20%;width:45%;height:12%;background:#e4c19b;border-radius:2px}
+
+/* Final paper masking and spacing adjustments for the notebook scene. */
+/* Polished composition: genuine college mark and an independently typeset schedule row. */
+/* Swap the generated mock logos for the supplied Faculty of Commerce emblem. */
+
+/* 09 — spiral notebook: clean background (text-free) + live HTML content */
+.poster .d9x{position:absolute;inset:0;background:#241b40;color:#19152f;overflow:hidden;font-family:"Cairo",sans-serif;direction:rtl}
+.poster .d9x-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:0}
+.poster .d9x>*:not(.d9x-bg){position:absolute}
+.poster .d9x-intro{left:482px;top:282px;width:338px;height:60px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;font-size:36px;font-weight:900;line-height:1.15;text-align:center;overflow:hidden;z-index:3;color:#1c1733}
+.poster .d9x-exam-title{font-family:"Amiri",serif;font-weight:900}
+.poster .d9x-tag{display:inline-block;padding:.04em .6em .1em;border-radius:999px;font:900 .82em/1.25 "Cairo",sans-serif;color:#fff;border:2px solid rgba(255,255,255,.9);box-shadow:0 3px 8px rgba(40,20,60,.3);background:#6f2c78}
+.poster .d9x-tag-midterm{background:linear-gradient(180deg,#e0452f,#9c1a14)}
+.poster .d9x-tag-quiz1{background:linear-gradient(180deg,#1f9d57,#126b3a)}
+.poster .d9x-tag-quiz2{background:linear-gradient(180deg,#2f6bf0,#1a3fa8)}
+.poster .d9x-tag-quiz3{background:linear-gradient(180deg,#8b5cf6,#5b2fc4)}
+.poster .d9x-subject-wrap{left:478px;top:346px;width:410px;height:206px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;z-index:3}
+.poster .d9x-pre{flex:0 0 auto;font-size:25px;font-weight:800;color:#5b4775;line-height:1.1;margin-bottom:2px}
+.poster .d9x-subject{flex:1 1 auto;min-height:0;width:100%;display:flex;align-items:center;justify-content:center;text-align:center;font-family:"Amiri",serif;font-weight:900;font-size:98px;line-height:1.08;color:#18132d;overflow:hidden;text-wrap:balance;overflow-wrap:anywhere}
+.poster .d9x-brush{left:446px;top:556px;width:440px;height:44px;z-index:2}
+.poster .d9x-chips{left:392px;top:606px;width:490px;height:92px;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;align-content:center;gap:.3em .4em;font-size:29px;z-index:4;overflow:visible}
+.poster .d9x-chip{position:relative;display:inline-block;white-space:nowrap;padding:.12em .8em .2em;border-radius:999px;font-weight:900;line-height:1.3;color:#fff;border:2px solid rgba(255,255,255,.85);box-shadow:0 3px 8px rgba(40,20,70,.3)}
+.poster .d9x-lvx{background:linear-gradient(180deg,#5a4290,#3b2a6b)}
+.poster .d9x-lv1{background:linear-gradient(180deg,#14a0ad,#0a6672)}
+.poster .d9x-lv2{background:linear-gradient(180deg,#ee7a2b,#b34a0c)}
+.poster .d9x-lv3b{background:linear-gradient(180deg,#2fb774,#14804c)}
+.poster .d9x-lv4{background:linear-gradient(180deg,#a855f7,#6b21a8)}
+.poster .d9x-lv3.gold{background:linear-gradient(180deg,#f8dc82,#cf9d2e);color:#10233f;border-color:#fff2c9;box-shadow:0 0 0 2px rgba(138,95,12,.55),0 5px 12px rgba(0,0,0,.28)}
+.poster .d9x-sec{background:linear-gradient(180deg,#3d4fa8,#26327a)}
+.poster .d9x-sys{background:linear-gradient(180deg,#7a3a8f,#4f2063)}
+.poster .d9x-chip .crown{position:absolute;display:block;width:1.5em;height:1.05em;top:-.95em;left:calc(50% - .75em)}
+.poster .d9x-chips:has(.crown){padding-top:.5em}
+.poster .d9x-tape{left:350px;top:690px;width:550px;height:132px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;padding:10px 34px 14px;background:linear-gradient(165deg,#f7dfc1,#e9c096 60%,#f4d5b0);clip-path:polygon(2% 9%,9% 3%,20% 7%,31% 2%,44% 6%,57% 1%,70% 6%,84% 2%,98% 8%,96% 30%,99% 52%,96% 74%,98% 94%,86% 98%,72% 93%,58% 99%,44% 94%,30% 99%,16% 94%,4% 98%,1% 76%,4% 52%,0 28%);z-index:5;color:#1c1733}
+.poster .d9x-tape small{font-size:24px;font-weight:900;color:#6a4a3a;line-height:1.15;flex:0 0 auto}
+.poster .d9x-tape strong{width:100%;min-height:72px;display:block;align-content:center;text-align:center;font-family:"Amiri",serif;font-size:43px;font-weight:900;line-height:1.22;white-space:normal;overflow-wrap:anywhere;overflow:visible;text-wrap:balance}
+.poster .d9x-photo{left:0;top:0;width:152px;height:265px;transform-origin:0 0;transform:matrix(.9276,.3849,-.1736,.9868,940,437);background:linear-gradient(160deg,#e7e2f0,#d3cde2);z-index:6;overflow:hidden;direction:ltr;box-shadow:inset 0 0 14px rgba(70,50,110,.25)}
+.poster .d9x-people{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;align-content:center;gap:4px;padding:6px}
+.poster .d9x-people img{display:block;object-fit:contain;max-width:none}
+.poster .d9x-people.one img{width:148px;height:148px}
+.poster .d9x-people.two{flex-direction:column;flex-wrap:nowrap}.poster .d9x-people.two img{width:122px;height:122px}
+.poster .d9x-people.many img{width:68px;height:68px;margin:6px 2px}
+.poster .d9x-clip{left:0;top:0;width:100%;height:100%;z-index:7;pointer-events:none;object-fit:fill;clip-path:polygon(995px 415px,1056px 434px,1057px 490px,1032px 497px,1010px 485px,990px 474px)}
+.poster .d9x-info{left:318px;top:826px;width:672px;height:214px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));direction:rtl;z-index:4}
+.poster .d9x-info.single{grid-template-columns:1fr}
+.poster .d9x-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;text-align:center;color:#17152d;padding:0 10px}
+.poster .d9x-cell:not(:last-child){border-left:3px solid rgba(40,30,70,.7)}
+.poster .d9x-cell svg{width:74px;height:74px;fill:none;stroke:#211b36;stroke-width:3.1;stroke-linecap:round;stroke-linejoin:round;margin-bottom:6px}
+.poster .d9x-cell small{font-size:34px;font-weight:900;line-height:1.2;white-space:nowrap}
+.poster .d9x-cell strong{font-size:48px;font-weight:900;line-height:1.2;white-space:nowrap}
+
+.poster .d9x-brand{left:36px;top:30px;width:178px;height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;z-index:2;text-align:center}
+.poster .d9x-brand b{font-size:31px;font-weight:900;line-height:1.15;white-space:nowrap}
+.poster .d9x-brand small{font-size:19px;font-weight:700;color:#e8d9f3;line-height:1.2;white-space:nowrap}
+/* Design 09: branding is printed directly on the cleaned notebook paper — no cards or translucent overlays. */
+.poster .d9x-faculty-logo{left:190px;top:118px;width:190px;height:190px;display:flex;align-items:center;justify-content:center;z-index:8;pointer-events:none}
+.poster .d9x-faculty-logo img{width:100%;height:100%;object-fit:contain;display:block;filter:drop-shadow(0 1px 1px rgba(50,35,55,.12))}
+.poster .d9x-university{left:755px;top:94px;width:245px;height:145px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;padding:0;background:transparent;border:0;border-radius:0;box-shadow:none;z-index:8;text-align:center}
+.poster .d9x-university strong{font-family:"Amiri",serif;font-size:39px;font-weight:900;line-height:1.25;color:#24204b;white-space:normal;text-shadow:0 1px 0 rgba(255,255,255,.25)}
+.poster .d9x-university span{font-family:"Cairo",sans-serif;font-size:23px;font-weight:800;line-height:1.25;color:#24204b;white-space:nowrap;direction:ltr}
+.poster .d9x-university:after{content:"";display:block;width:78%;height:4px;margin-top:3px;border-radius:99px;background:linear-gradient(90deg,transparent,#dcae36,transparent)}
+
+/* ===== Group (level / section / system) emphasis in designs 7-10 ===== */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Imported exact styling for selected Design 10 */
+/* New poster directions — isolated from the original five templates. */
+.poster .d10{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;isolation:isolate}
+
+
+
+
+
+
+
+
+
+
+
+.poster .d10-title p{font-size:calc(35px * var(--k)) !important;line-height:1.25;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d10-title .exam-tag{font-size:.72em}
+.poster .d10-subject h2{width:100%;font-size:calc(62px * var(--k));line-height:1.22;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d10-meta{display:flex;flex-wrap:wrap;gap:calc(9px * var(--k));max-width:100%}
+
+
+
+.poster .d10-schedule{display:flex;flex-wrap:wrap;gap:calc(12px * var(--k));min-width:0}
+
+
+
+
+
+.poster .d10-prof{display:flex;align-items:center;gap:calc(14px * var(--k));min-width:0}
+
+/* 06 — Swiss editorial grid / folded paper sculpture */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 07 — luminous glass / information HUD */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 08 — hand-built paper collage / torn editorial sheet */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 09 — cinematic dark academic still / brass hourglass */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 10 — purple spiral-notepad announcement / faithful 3D reference recreation */
+.poster .d10{background:#d9d2f2;color:#262044}
+.poster .d10-scene{position:absolute;inset:0;width:100%;height:100%;object-fit:fill;z-index:0}
+.poster .d10-logo{position:absolute;z-index:4;top:1.7%;right:1.8%;width:14.2%;height:14.2%;object-fit:contain;filter:drop-shadow(0 5px 6px rgba(42,25,83,.15))}
+.poster .d10-headline{position:absolute;z-index:3;left:41.2%;top:32.2%;width:46.1%;height:8.4%;display:flex;align-items:center;justify-content:center;padding:0 2.2%;border-radius:42px;background:linear-gradient(135deg,#7046A9 0%,#4D2B83 58%,#3D226E 100%);border:2px solid rgba(255,255,255,.52);box-shadow:0 5px 10px rgba(45,25,83,.15);overflow:hidden}
+.poster .d10-headline .d10-title{width:100%;min-width:0}
+.poster .d10-headline .d10-title p{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;margin:0;color:#fff;font-size:calc(36px * var(--k));font-weight:900;line-height:1.12;text-align:center;white-space:normal;text-wrap:balance;overflow-wrap:anywhere}
+.poster .d10-headline .d10-title .exam-tag{display:inline-flex !important;align-items:center;justify-content:center;white-space:nowrap;padding:5px 22px !important;margin:0;background:rgba(37,20,72,.22) !important;color:#fff !important;border:1.5px solid rgba(255,255,255,.72) !important;border-radius:999px;box-shadow:0 2px 5px rgba(25,13,54,.16) !important;font-size:calc(32px * var(--k)) !important;font-weight:900;line-height:1.08;text-shadow:0 2px 3px rgba(25,13,54,.25)}
+.poster .d10-subject{position:absolute;z-index:3;left:27.1%;top:42.3%;width:60.8%;height:15.6%;display:flex;align-items:center;justify-content:center;padding:0 4%;border-radius:48px;background:linear-gradient(145deg,#FFFFFF,#ECE8F8);border:1px solid rgba(255,255,255,.92);box-shadow:0 9px 20px rgba(78,61,133,.09);overflow:hidden}
+.poster .d10-subject:after{content:"";position:absolute;left:35%;bottom:10%;width:43%;height:9px;border-radius:99px;background:linear-gradient(90deg,#F4B62F,#E9A91B);box-shadow:0 2px 2px rgba(176,123,22,.16);transform:rotate(-3deg)}
+.poster .d10-subject h2{position:relative;z-index:1;width:100%;margin:0 0 2.5%;color:#181B2D;font-family:Cairo,Arial,sans-serif;font-weight:900;font-size:calc(51px * var(--k));line-height:1.2;text-align:center;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d10-info{position:absolute;z-index:3;left:20.2%;top:58.8%;width:70%;height:18.3%;display:grid;grid-template-columns:minmax(0,1.48fr) minmax(0,.84fr) minmax(0,1.08fr);align-items:stretch;padding:1.1% 1.35%;border:2px solid rgba(255,255,255,.98);border-radius:58px;background:linear-gradient(135deg,#FBFAFF 0%,#E8E2F8 100%);box-shadow:0 13px 24px rgba(58,44,112,.15);overflow:hidden}
+.poster .d10-info.d10-cols-2{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+.poster .d10-info.d10-cols-1{grid-template-columns:minmax(0,1fr)}
+.poster .d10-info-cell{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:calc(5px * var(--k));min-width:0;padding:0 4%;text-align:center;position:relative}
+.poster .d10-info-cell:not(:last-child):after{content:"";position:absolute;top:9%;bottom:9%;left:0;width:2px;background:rgba(51,37,86,.72);border-radius:2px}
+.poster .d10-info-cell svg{width:calc(48px * var(--k));height:calc(48px * var(--k));flex:0 0 auto;fill:none;stroke:#302052;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}
+.poster .d10-info-cell.d10-info-group{display:grid;grid-template-columns:calc(42px * var(--k)) minmax(0,1fr);align-items:center;column-gap:calc(10px * var(--k));text-align:right;padding-inline:3.5%}
+.poster .d10-info-cell.d10-info-group svg{width:calc(40px * var(--k));height:calc(40px * var(--k));justify-self:center;fill:#302052;stroke:#302052;stroke-width:2.6}
+.poster .d10-meta-stack{display:flex;flex-direction:column;justify-content:center;gap:calc(7px * var(--k));min-width:0;width:100%;direction:rtl}
+.poster .d10-meta-row{display:grid;grid-template-columns:27% minmax(0,1fr);align-items:baseline;column-gap:calc(5px * var(--k));min-width:0}
+.poster .d10-meta-row small{font-size:calc(17px * var(--k));font-weight:900;color:#5D4B7D;line-height:1.1;white-space:nowrap}
+.poster .d10-meta-row strong{max-width:100%;font-size:calc(20px * var(--k));font-weight:900;color:#261B45;line-height:1.16;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d10-info-time svg,.poster .d10-info-date svg{width:calc(45px * var(--k));height:calc(45px * var(--k))}
+.poster .d10-info-cell small{font-size:calc(21px * var(--k));font-weight:900;color:#2C2442;line-height:1.12;white-space:nowrap}
+.poster .d10-info-cell strong{max-width:100%;font-size:calc(24px * var(--k));font-weight:900;color:#24183F;line-height:1.2;overflow-wrap:anywhere;text-wrap:balance}
+.poster .d10-info-cell.d10-info-group .d10-meta-row small{font-size:calc(17px * var(--k));color:#5D4B7D}
+.poster .d10-info-cell.d10-info-group .d10-meta-row strong{font-size:calc(20px * var(--k));color:#261B45}
+.poster .d10-professor{position:absolute;z-index:4;left:44.5%;top:78.2%;width:42.8%;height:15.4%;display:flex;align-items:center;gap:calc(17px * var(--k));padding:1.4% 3.5% 1.4% 17%;border:3px solid rgba(255,255,255,.9);border-radius:48px;background:linear-gradient(135deg,#382267 0%,#29174F 58%,#211541 100%);box-shadow:0 10px 18px rgba(35,22,73,.25);color:#fff;min-width:0}
+.poster .d10-person-icon{position:absolute;left:-31%;top:50%;transform:translateY(-50%);width:43%;aspect-ratio:1/1;display:grid;place-items:center;border-radius:50%;background:linear-gradient(145deg,#6445A7,#2E1D62);border:6px solid #B58AE8;box-shadow:0 4px 10px rgba(31,19,62,.3),inset 0 0 0 2px rgba(255,255,255,.18)}
+.poster .d10-person-icon svg{width:70%;height:70%;fill:#fff;filter:drop-shadow(0 2px 3px rgba(0,0,0,.12))}
+.poster .d10-prof-copy{display:flex;flex-direction:column;gap:calc(2px * var(--k));min-width:0;width:100%;padding-right:3%}
+.poster .d10-prof-copy small{font-size:calc(19px * var(--k));font-weight:900;color:#E5DBFA;line-height:1.2;text-shadow:0 1px 2px rgba(0,0,0,.18)}
+.poster .d10-prof-copy strong{font-size:calc(31px * var(--k));font-weight:900;color:#fff;line-height:1.2;overflow-wrap:anywhere;text-wrap:balance;text-shadow:0 2px 4px rgba(0,0,0,.22)}
+.poster .d10-prof-copy i{font-style:normal;color:#D6C7F2}
+
+/* Selector previews for 06–10; the application controls remain unchanged. */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.studio .mini-10{background:linear-gradient(135deg,#F2EFFF,#BDB4E8)}
+.studio .mini-10 i:nth-child(1){top:14%;right:12%;width:70%;height:76%;background:linear-gradient(145deg,#fff,#D8D1F0);border:2px solid #7865AD;border-radius:7px;box-shadow:-4px 5px 0 #493477}
+.studio .mini-10 i:nth-child(2){top:33%;right:20%;width:52%;height:14%;background:#5B3B91;border-radius:999px}
+.studio .mini-10 i:nth-child(3){bottom:9%;left:8%;width:28%;height:19%;background:#5D4A95;border:3px solid #E1C7FA;border-radius:8px}
+
+
+/* Fine-fit refinements for the compact square composition. */
+
+
+
+
+/* The editorial rail occupies the physical left edge; reserve it rather than overlaying content. */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* Design 10 — stronger hierarchy, readable study details, and resilient staff names. */
+.poster .d10-headline{
+  background:linear-gradient(135deg,#7750B2 0%,#4F2B86 56%,#321A61 100%);
+  border:2px solid rgba(255,255,255,.78);
+  box-shadow:0 7px 0 rgba(42,24,78,.18),0 10px 22px rgba(45,25,83,.22),inset 0 1px 0 rgba(255,255,255,.28);
+}
+.poster .d10-headline .d10-title .exam-tag{
+  position:relative;
+  display:inline-flex !important;
+  align-items:center;
+  justify-content:center;
+  min-width:54%;
+  padding:calc(5px * var(--k)) calc(27px * var(--k)) !important;
+  margin:0;
+  color:#2D1A4D !important;
+  background:linear-gradient(180deg,#FFF3B2 0%,#FFD65C 42%,#EAA92D 100%) !important;
+  border:3px solid #FFF9D8 !important;
+  border-radius:999px;
+  box-shadow:0 4px 0 #A96C1D,0 7px 14px rgba(22,12,48,.32),inset 0 2px 3px rgba(255,255,255,.88) !important;
+  font-size:calc(35px * var(--k)) !important;
+  font-weight:1000;
+  line-height:1.02;
+  letter-spacing:.035em;
+  text-shadow:0 1px 0 rgba(255,255,255,.65);
+}
+.poster .d10-headline .d10-title .exam-tag:before{
+  content:"✦";
+  display:inline-block;
+  margin-inline-end:calc(11px * var(--k));
+  color:#6A3B83;
+  font-size:.62em;
+  line-height:1;
+  text-shadow:0 1px 0 rgba(255,255,255,.7);
+}
+.poster .d10-info{
+  grid-template-columns:minmax(0,1.62fr) minmax(0,.78fr) minmax(0,1.08fr);
+  background:linear-gradient(135deg,#FFFFFF 0%,#F0EBFF 48%,#DED5F3 100%);
+  box-shadow:0 13px 24px rgba(58,44,112,.18),inset 0 1px 0 #fff;
+}
+.poster .d10-info.d10-cols-2{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr)}
+.poster .d10-info.d10-cols-1{grid-template-columns:minmax(0,1fr)}
+.poster .d10-info-cell.d10-info-group{
+  display:flex;
+  align-items:stretch;
+  justify-content:center;
+  padding-inline:2.5%;
+  text-align:right;
+}
+.poster .d10-meta-stack{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  gap:calc(4px * var(--k));
+  width:100%;
+  min-width:0;
+  direction:rtl;
+}
+.poster .d10-meta-row{
+  display:grid;
+  grid-template-columns:minmax(calc(70px * var(--k)),.58fr) minmax(0,1.42fr);
+  align-items:center;
+  gap:calc(6px * var(--k));
+  min-width:0;
+  padding:calc(2px * var(--k)) calc(5px * var(--k));
+  border:1px solid rgba(83,59,133,.18);
+  border-radius:calc(8px * var(--k));
+  background:linear-gradient(90deg,rgba(255,255,255,.92),rgba(236,230,250,.96));
+  box-shadow:0 2px 4px rgba(56,35,94,.06);
+}
+.poster .d10-meta-row small{
+  display:block;
+  padding:calc(3px * var(--k)) calc(5px * var(--k));
+  border-radius:calc(6px * var(--k));
+  color:#fff;
+  background:linear-gradient(135deg,#65439A,#43266F);
+  font-size:calc(14px * var(--k));
+  font-weight:1000;
+  line-height:1.08;
+  text-align:center;
+  white-space:nowrap;
+  opacity:1;
+}
+.poster .d10-meta-row:nth-child(2) small{background:linear-gradient(135deg,#D6A52C,#A76B1D);color:#281A40}
+.poster .d10-meta-row:nth-child(3) small{background:linear-gradient(135deg,#8972BD,#5B438E)}
+.poster .d10-meta-row:nth-child(4) small{background:linear-gradient(135deg,#4B658B,#2F4264)}
+.poster .d10-meta-row strong{
+  display:block;
+  min-width:0;
+  max-width:100%;
+  color:#21163D;
+  font-size:calc(18px * var(--k));
+  font-weight:1000;
+  line-height:1.12;
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+}
+.poster .d10-info-cell.d10-info-time svg,.poster .d10-info-cell.d10-info-date svg{width:calc(48px * var(--k));height:calc(48px * var(--k));stroke-width:4.2}
+.poster .d10-info-cell small{font-size:calc(22px * var(--k));font-weight:1000;color:#2B1E49}
+.poster .d10-info-cell strong{font-size:calc(25px * var(--k));font-weight:1000;color:#21153D;line-height:1.2}
+.poster .d10-professor{
+  left:43.8%;
+  top:78.1%;
+  width:43.5%;
+  height:15.8%;
+  padding:1.2% 3.2% 1.2% 18%;
+  border:3px solid rgba(255,255,255,.98);
+  background:linear-gradient(135deg,#493078 0%,#2F1B59 54%,#21133F 100%);
+  box-shadow:0 10px 20px rgba(35,22,73,.3),inset 0 1px 0 rgba(255,255,255,.22);
+}
+.poster .d10-person-icon{
+  overflow:hidden;
+  background:linear-gradient(145deg,#7354B3,#342066);
+  border:6px solid #C39AF0;
+  box-shadow:0 5px 13px rgba(31,19,62,.32),inset 0 0 0 2px rgba(255,255,255,.2);
+}
+.poster .d10-person-icon .d10-avatar-single{
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:50% 17%;
+  border-radius:50%;
+}
+.poster .d10-avatar-pair{position:absolute;inset:0;display:block}
+.poster .d10-avatar-pair img{
+  position:absolute;
+  top:10%;
+  width:65%;
+  height:80%;
+  object-fit:cover;
+  object-position:50% 17%;
+  border:2px solid rgba(255,255,255,.9);
+  border-radius:50%;
+  background:#57418B;
+}
+.poster .d10-avatar-pair img:first-child{left:-7%}
+.poster .d10-avatar-pair img:last-child{right:-7%}
+.poster .d10-prof-copy{
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:flex-start;
+  gap:calc(3px * var(--k));
+  min-width:0;
+  width:100%;
+  padding:0 1% 0 0;
+}
+.poster .d10-prof-copy small{
+  color:#F3DFB2;
+  font-size:calc(18px * var(--k));
+  font-weight:1000;
+  line-height:1.15;
+  text-shadow:0 1px 2px rgba(0,0,0,.26);
+}
+.poster .d10-prof-names{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:flex-start;
+  gap:calc(2px * var(--k)) calc(8px * var(--k));
+  width:100%;
+  min-width:0;
+  max-height:calc(76px * var(--k));
+  overflow:hidden;
+  direction:rtl;
+}
+.poster .d10-prof-name{
+  display:inline-block;
+  max-width:100%;
+  color:#fff;
+  font-size:calc(30px * var(--k));
+  font-weight:1000;
+  line-height:1.14;
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+  text-shadow:0 2px 4px rgba(0,0,0,.24);
+}
+.poster .d10-prof-count-2 .d10-prof-name{font-size:calc(24px * var(--k))}
+.poster .d10-prof-count-3 .d10-prof-name{font-size:calc(21px * var(--k))}
+.poster .d10-prof-count-4 .d10-prof-name{font-size:calc(18px * var(--k))}
+.poster .d10-prof-placeholder{opacity:.72}
+/* Keep the new compact metadata typography above legacy Design 10 selectors. */
+.poster .d10-info-cell.d10-info-group .d10-meta-row small{
+  color:#fff;
+  font-size:calc(14px * var(--k));
+  font-weight:1000;
+  opacity:1;
+}
+.poster .d10-info-cell.d10-info-group .d10-meta-row strong{
+  color:#21163D;
+  font-size:calc(18px * var(--k));
+  font-weight:1000;
+}
+
+/* Design 10 — final readability and conditional academic distinction badge. */
+.poster .d10-info{
+  top:58.6%;
+  height:19%;
+  grid-template-columns:minmax(0,1.68fr) minmax(0,.78fr) minmax(0,1.08fr);
+}
+.poster .d10-info.d10-cols-2{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr)}
+.poster .d10-info.d10-cols-1{grid-template-columns:minmax(0,1fr)}
+.poster .d10-info-cell.d10-info-group{padding-inline:2.4%}
+.poster .d10-meta-stack{gap:calc(3px * var(--k));}
+.poster .d10-meta-row{
+  grid-template-columns:minmax(calc(74px * var(--k)),.52fr) minmax(0,1.48fr);
+  min-height:calc(42px * var(--k));
+  padding:calc(2px * var(--k)) calc(6px * var(--k));
+  border-radius:calc(9px * var(--k));
+}
+.poster .d10-meta-row small{
+  font-size:calc(17px * var(--k));
+  line-height:1.14;
+  padding:calc(4px * var(--k)) calc(5px * var(--k));
+}
+.poster .d10-meta-row strong{
+  font-size:calc(23px * var(--k));
+  line-height:1.14;
+  font-weight:1000;
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+}
+.poster .d10-info-cell.d10-info-group .d10-meta-row small{font-size:calc(17px * var(--k));}
+.poster .d10-info-cell.d10-info-group .d10-meta-row strong{font-size:calc(23px * var(--k));}
+.poster .d10-info-cell.d10-info-group .d10-meta-row strong.d10-honored-level{color:#5E3B0B;}
+.poster .d10-meta-row.d10-meta-honored{
+  border:2px solid #D8A33A;
+  background:linear-gradient(115deg,#FFF9E5 0%,#F5E5B4 55%,#FFFDF3 100%);
+  box-shadow:0 3px 9px rgba(177,125,28,.22),inset 0 1px 0 #fff;
+}
+.poster .d10-meta-row.d10-meta-honored small{
+  color:#fff;
+  background:linear-gradient(145deg,#9C6A1E,#6F4710);
+  border:1px solid #E5BF64;
+}
+.poster .d10-meta-row strong.d10-honored-level{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  gap:0;
+  line-height:1;
+  color:#5E3B0B;
+}
+.poster .d10-honored-level .d10-crown{
+  display:block;
+  width:calc(31px * var(--k));
+  height:calc(20px * var(--k));
+  overflow:visible;
+  flex:0 0 auto;
+}
+.poster .d10-info-cell.d10-info-time svg,.poster .d10-info-cell.d10-info-date svg{
+  width:calc(51px * var(--k));
+  height:calc(51px * var(--k));
+}
+.poster .d10-info-cell.d10-info-time small,.poster .d10-info-cell.d10-info-date small{font-size:calc(23px * var(--k));}
+.poster .d10-info-cell.d10-info-time strong,.poster .d10-info-cell.d10-info-date strong{font-size:calc(27px * var(--k));line-height:1.18;}
+
+/* Midterm uses a deliberately red frame; Quiz categories keep the gold treatment. */
+.poster .d10-headline .d10-title .exam-tag.exam-midterm{
+  color:#fff !important;
+  background:linear-gradient(180deg,#F05A51 0%,#CF252B 48%,#94151F 100%) !important;
+  border:3px solid #FFE2DC !important;
+  box-shadow:0 4px 0 #761018,0 7px 16px rgba(156,17,30,.42),inset 0 2px 3px rgba(255,255,255,.38) !important;
+  text-shadow:0 2px 3px rgba(70,0,0,.42);
+}
+.poster .d10-headline .d10-title .exam-tag.exam-midterm:before{color:#FFF0C9;}
+
+/* Staff panel: all names remain visible, each on its own line. */
+.poster .d10-professor{
+  top:77.8%;
+  height:16.3%;
+  padding-top:1%;
+  padding-bottom:1%;
+}
+.poster .d10-prof-copy{
+  height:100%;
+  min-height:0;
+  justify-content:center;
+  align-items:stretch;
+  gap:calc(2px * var(--k));
+}
+.poster .d10-prof-copy small{
+  flex:0 0 auto;
+  font-size:calc(19px * var(--k));
+  line-height:1.15;
+  white-space:nowrap;
+}
+.poster .d10-prof-names{
+  display:flex;
+  flex:1 1 auto;
+  flex-direction:column;
+  flex-wrap:nowrap;
+  align-items:stretch;
+  justify-content:center;
+  gap:calc(1px * var(--k));
+  width:100%;
+  max-height:none;
+  min-height:0;
+  overflow:visible;
+  direction:rtl;
+}
+.poster .d10-prof-name{
+  display:block;
+  flex:0 0 auto;
+  width:100%;
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:anywhere;
+  text-wrap:pretty;
+  text-align:right;
+  font-size:calc(29px * var(--k));
+  line-height:1.08;
+}
+.poster .d10-prof-count-2 .d10-prof-name{font-size:calc(25px * var(--k));}
+.poster .d10-prof-count-3 .d10-prof-name{font-size:calc(22px * var(--k));}
+.poster .d10-prof-count-4 .d10-prof-name{font-size:calc(19px * var(--k));}
