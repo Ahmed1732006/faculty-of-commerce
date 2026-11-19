@@ -8,11 +8,13 @@
     list.innerHTML='';
     extras().forEach(function(x,i){
       var fem=x.g==='female',row=document.createElement('div');row.className='xp-row';
-      var tag=document.createElement('span');tag.className='xp-tag';tag.textContent=fem?'أستاذة':'أستاذ';
+      var currentGender=fem?'female':'male';var tag=document.createElement('button');tag.type='button';tag.className='xp-tag xp-gender-toggle';tag.textContent=fem?'أستاذة':'أستاذ';tag.title='اضغط لتغيير النوع يدويًا';tag.setAttribute('aria-label','النوع الحالي '+tag.textContent+'؛ اضغط للتغيير');
+      tag.addEventListener('click',function(){currentGender=currentGender==='female'?'male':'female';update({extraProfs:extras().map(function(y,j){return j===i?{g:currentGender,n:inp.value}:y})});tag.textContent=currentGender==='female'?'أستاذة':'أستاذ';tag.setAttribute('aria-label','النوع الحالي '+tag.textContent+'؛ اضغط للتغيير')});
       var lab=document.createElement('label');lab.className='field';
       var inp=document.createElement('input');inp.type='text';inp.dir='auto';inp.value=x.n||'';
       inp.placeholder=fem?'اسم الأستاذة':'اسم الأستاذ';inp.setAttribute('aria-label',inp.placeholder);
       inp.addEventListener('input',function(){update({extraProfs:extras().map(function(y,j){return j===i?{g:y.g,n:inp.value}:y})})});
+      inp.addEventListener('professor-gender',function(event){currentGender=event.detail==='female'?'female':'male';update({extraProfs:extras().map(function(y,j){return j===i?{g:currentGender,n:inp.value}:y})});tag.textContent=currentGender==='female'?'أستاذة':'أستاذ';tag.setAttribute('aria-label','النوع الحالي '+tag.textContent+'؛ اضغط للتغيير')});
       lab.appendChild(inp);
       var del=document.createElement('button');del.type='button';del.className='xp-del';del.textContent='×';del.setAttribute('aria-label','حذف');
       del.addEventListener('click',function(){update({extraProfs:extras().filter(function(_,j){return j!==i})});window.renderExtraProfs()});

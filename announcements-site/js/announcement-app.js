@@ -476,7 +476,7 @@
       ${meta.length ? renderMeta(meta) : ''}
       <img class="notice-art" src="${art}" alt="">
       <footer class="notice-footer"><span>كلية التجارة — جامعة المنوفية</span>${pageNum}</footer>
-      <span class="dsig" dir="ltr">Design A.M</span>
+      <span class="dsig" dir="ltr">Design Ahmed Mousa</span>
     </article>`;
   }
 

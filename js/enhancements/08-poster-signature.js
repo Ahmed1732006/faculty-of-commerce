@@ -4,7 +4,7 @@
     try{
       var r=el||document.getElementById('poster');if(!r||!r.querySelector)return;
       var root=r.querySelector('.design-root');if(!root||root.querySelector('.dsig'))return;
-      var sp=document.createElement('span');sp.className='dsig';sp.textContent='Design A.M';root.appendChild(sp);
+      var sp=document.createElement('span');sp.className='dsig';sp.textContent='Design Ahmed Mousa';root.appendChild(sp);
     }catch(e){}
   }
   var old=window.__itvAfterRender;

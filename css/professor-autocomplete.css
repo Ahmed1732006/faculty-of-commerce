@@ -1,0 +1,56 @@
+/* قائمة اقتراح أسماء أعضاء هيئة التدريس */
+.studio .prof-autocomplete-host{position:relative;z-index:2}
+.studio .prof-autocomplete-host:focus-within{z-index:120}
+.studio .prof-autocomplete-anchor{position:relative;display:block;width:100%;min-width:0}
+.studio .prof-autocomplete-anchor>input{display:block;width:100%;min-width:0}
+.studio .prof-suggest{
+  position:absolute;bottom:calc(100% + 7px);inset-inline:0;z-index:99999;
+  overflow:hidden;border:1px solid rgba(222,190,116,.62);border-radius:15px;
+  background:linear-gradient(155deg,#10243a 0%,#091727 100%);
+  box-shadow:0 16px 36px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.055);
+  color:#f5f0e5;text-align:right;direction:rtl;
+}
+.studio .prof-suggest[hidden]{display:none!important}
+.studio .prof-suggest-head{
+  display:flex;align-items:center;justify-content:space-between;gap:10px;
+  padding:10px 13px;border-bottom:1px solid rgba(224,189,112,.2);
+  background:linear-gradient(90deg,rgba(83,197,209,.09),rgba(212,179,106,.13));
+}
+.studio .prof-suggest-title{font-size:12px;font-weight:800;color:#f4dfaa}
+.studio .prof-suggest-count{
+  flex:0 0 auto;padding:3px 8px;border-radius:999px;background:rgba(212,179,106,.15);
+  border:1px solid rgba(212,179,106,.35);color:#f4dfaa;font-size:11px;font-weight:800;
+}
+.studio .prof-suggest-list{max-height:265px;overflow-y:auto;overscroll-behavior:contain;padding:5px}
+.studio .prof-suggest-item{
+  display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;
+  padding:9px 10px;border:0;border-bottom:1px solid rgba(163,185,203,.1);
+  border-radius:9px;background:transparent;color:#f5f0e5;text-align:right;cursor:pointer;
+  font:inherit;transition:background .15s ease,transform .15s ease;
+}
+.studio .prof-suggest-item:last-child{border-bottom:0}
+.studio .prof-suggest-item:hover,.studio .prof-suggest-item.is-active{
+  background:linear-gradient(90deg,rgba(83,197,209,.13),rgba(212,179,106,.13));
+  outline:1px solid rgba(212,179,106,.35);
+}
+.studio .prof-suggest-copy{display:grid;gap:3px;min-width:0}
+.studio .prof-suggest-name{font-size:14px;font-weight:800;color:#fff8e9;line-height:1.5}
+.studio .prof-suggest-dept{font-size:11px;color:#a9c0d0;font-weight:600}
+.studio .prof-suggest-pick{
+  flex:0 0 auto;padding:4px 8px;border-radius:8px;border:1px solid rgba(83,197,209,.3);
+  color:#9fe0df;background:rgba(83,197,209,.08);font-size:11px;font-weight:800;
+}
+.studio .prof-suggest-empty{display:grid;gap:5px;padding:15px 13px;color:#d9e3ec}
+.studio .prof-suggest-empty strong{font-size:13px;color:#f4dfaa}
+.studio .prof-suggest-empty span{font-size:12px;color:#b7c5d3;line-height:1.65}
+.studio .prof-suggest-list::-webkit-scrollbar{width:8px}
+.studio .prof-suggest-list::-webkit-scrollbar-track{background:rgba(255,255,255,.04);border-radius:8px}
+.studio .prof-suggest-list::-webkit-scrollbar-thumb{background:rgba(212,179,106,.45);border-radius:8px}
+.studio .prof-autocomplete-host input[aria-expanded="true"]{border-color:#d4b36a!important;box-shadow:0 0 0 3px rgba(212,179,106,.12)!important}
+.studio .prof-autocomplete-host:focus-within,.studio .xp-row:focus-within{position:relative;z-index:160}
+.studio .xp-row .prof-autocomplete-host{flex:1;min-width:0}
+@media(max-width:520px){
+  .studio .prof-suggest-list{max-height:225px}
+  .studio .prof-suggest-name{font-size:13px}
+  .studio .prof-suggest-item{padding:8px}
+}

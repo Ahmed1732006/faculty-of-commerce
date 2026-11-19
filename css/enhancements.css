@@ -464,12 +464,15 @@ html,body{background:#041416 !important}
 
 /* ===== Original style block 11 ===== */
 
-/* توقيع التصميم: تلميح صغير داخل الإعلان */
-.poster .dsig{position:absolute;z-index:5;left:50%;bottom:5px;transform:translateX(-50%);display:block;white-space:nowrap;direction:ltr;
-  font-family:"Cairo",sans-serif;font-weight:700;font-size:13px;letter-spacing:.34em;text-transform:uppercase;line-height:1;
-  color:#f6dc94;opacity:.78;pointer-events:none;text-shadow:0 1px 2px rgba(0,0,0,.45)}
-.poster .dsig:before,.poster .dsig:after{content:"";display:inline-block;width:5px;height:5px;background:currentColor;transform:rotate(45deg);margin:0 .9em;vertical-align:middle;position:relative;top:-1px}
-.poster .d2 .dsig{color:#8a6420;text-shadow:none;opacity:.7}
+/* توقيع هوية المصمم: شارة واضحة ومتوازنة على جميع القوالب */
+.poster .dsig{position:absolute;z-index:30;left:50%;bottom:12px;transform:translateX(-50%);display:block;
+  box-sizing:border-box;max-width:calc(100% - 48px);padding:9px 22px;overflow:hidden;white-space:nowrap;direction:ltr;unicode-bidi:isolate;
+  border:2px solid #f0cf83;border-radius:999px;
+  background:linear-gradient(135deg,rgba(5,15,29,.98) 0%,rgba(21,34,57,.98) 55%,rgba(7,18,33,.98) 100%);
+  color:#fff0c8;font-family:"Cairo",sans-serif;font-weight:900;font-size:clamp(18px,1.5vw,22px);letter-spacing:.035em;text-transform:none;line-height:1.15;
+  opacity:1;pointer-events:none;text-align:center;text-shadow:0 1px 3px rgba(0,0,0,.72);
+  box-shadow:0 0 0 3px rgba(7,18,33,.72),0 0 0 4px rgba(232,194,112,.38),0 7px 20px rgba(0,0,0,.38),inset 0 1px 0 rgba(255,255,255,.18)}
+.poster .dsig:before,.poster .dsig:after{content:"";display:inline-block;width:8px;height:8px;background:#f2d18a;transform:rotate(45deg);margin:0 .85em;vertical-align:middle;position:relative;top:-2px;box-shadow:0 0 7px rgba(242,209,138,.55)}
 
 
 /* ===== Original style block 12 ===== */
@@ -486,6 +489,9 @@ html,body{background:#041416 !important}
 .studio .xp-row{display:flex;align-items:center;gap:8px}
 .studio .xp-row .field{flex:1;margin:0;min-width:0}
 .studio .xp-tag{flex:none;min-width:62px;text-align:center;padding:9px 10px;border-radius:12px;font-size:13px;font-weight:800;background:rgba(224,189,112,.15);border:1px solid rgba(224,189,112,.45);color:#f3dca0}
+.studio .xp-gender-toggle{font-family:inherit;cursor:pointer;transition:background .15s,border-color .15s,transform .15s}
+.studio .xp-gender-toggle:hover,.studio .xp-gender-toggle:focus-visible{background:rgba(83,197,209,.17);border-color:rgba(83,197,209,.7);outline:none}
+.studio .xp-gender-toggle:active{transform:scale(.97)}
 .studio .xp-del,.studio .xp-cancel{flex:none;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:transparent;color:#ffb4b4;cursor:pointer;font-family:inherit}
 .studio .xp-del{width:38px;height:38px;font-size:19px;line-height:1}
 .studio .xp-cancel{height:38px;padding:0 14px;font-size:13px;font-weight:700;color:#dce6ef}
