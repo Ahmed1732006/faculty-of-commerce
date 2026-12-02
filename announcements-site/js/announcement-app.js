@@ -6,13 +6,14 @@
   const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, ch => ({
     '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'
   })[ch]);
-  const DESIGN_IDS = [17, 15, 19, 6, 9, 4, 2, 5, 11, 20, 21, 16, 14, 13, 12, 18, 10, 1, 3];
-  const DEFAULT_STYLE = 17;
+  const DESIGN_IDS = [40, 41, 42, 45, 46, 47, 31, 32, 33, 34, 35, 36, 37, 38, 39, 22, 23, 24, 25, 26, 27, 28, 29, 30, 17, 15, 19, 6, 9, 4, 2, 5, 11, 20, 21, 16, 14, 13, 12, 18, 10, 1, 3];
+  const DEFAULT_STYLE = 22;
   const DESIGN_NAMES = {
+    31: 'تذكرة الصعود', 32: 'ورقة النتيجة', 33: 'ساعة الامتحان', 34: 'لوحة المغادرة', 35: 'محادثة الكلية', 36: 'بطاقة الهوية', 37: 'جريدة الكلية', 38: 'شاشة القفل', 39: 'خط المترو', 40: 'ورقة الإجابة', 41: 'البردية', 42: 'الكتاب المفتوح', 45: 'الخطاب البريدي', 46: 'نافذة الكود', 47: 'المدار', 
     1: 'الديوان', 3: 'الرخام', 2: 'الوثيقة', 4: 'الحرم', 5: 'الختم', 6: 'المفكرة',
     9: 'الدفتر', 10: 'المفكرة ثلاثية الأبعاد', 11: 'الظرف الأكاديمي', 12: 'المسودة',
     13: 'دفتر الأفكار', 14: 'المفكرة البنفسجية', 15: 'المكتب', 16: 'المفكرة التحريرية',
-    17: 'الباوهاوس', 18: 'دفتر المحاضرة', 19: 'المدار', 20: 'الرواق', 21: 'الجريدة'
+    17: 'الباوهاوس', 22: 'الذهب الملكي', 23: 'النيون', 24: 'قصاصات الورق', 25: 'المخطط الهندسي', 26: 'الزخرفة الإسلامية', 27: 'زجاج الغروب', 28: 'عاجل', 29: 'لوحة الفلين', 30: 'التحرير السويسري', 18: 'دفتر المحاضرة', 19: 'المدار', 20: 'الرواق', 21: 'الجريدة'
   };
   const DESIGN_ART = {
     1: '../assets/images/announcement-scene.webp',
@@ -429,7 +430,7 @@
   function renderMeta(meta) {
     if (!meta.length) return '';
     return `<section class="notice-meta" aria-label="التاريخ والوقت والمكان">${meta.map(item => `
-      <div class="notice-meta-chip"><span class="notice-meta-icon">${escapeHtml(item.icon)}</span><span class="notice-meta-copy"><small>${escapeHtml(item.label)}</small><strong>${escapeHtml(item.value)}</strong></span></div>
+      <div class="notice-meta-chip"><span class="notice-meta-icon${item.icon === '▦' ? ' is-cal' : item.icon === '◷' ? ' is-clock' : ''}">${escapeHtml(item.icon)}</span><span class="notice-meta-copy"><small>${escapeHtml(item.label)}</small><strong>${escapeHtml(item.value)}</strong></span></div>
     `).join('')}</section>`;
   }
 
@@ -465,7 +466,7 @@
     const titleSize = topic.length > 62 ? 43 : topic.length > 43 ? 50 : topic.length > 27 ? 56 : 64;
     const pageNum = total > 1 ? `<span class="pages-count" dir="ltr">${index + 1} / ${total}</span>` : '<span class="pages-count">إعلان الكلية</span>';
     return `<article class="${pageClasses}" dir="rtl" data-page="${index + 1}">
-      <div class="notice-bg-orbit"></div>
+      <div class="notice-bg-orbit"></div>${window.NEW_DESIGN_DECO ? window.NEW_DESIGN_DECO(Number(styleId)) : ''}
       <header class="notice-header">
         <div class="notice-brand"><img src="../assets/images/university-logo.png" alt=""><div class="notice-brand-copy"><strong>كلية التجارة</strong><span>جامعة المنوفية · Menoufia University</span></div></div>
       </header>
@@ -811,56 +812,13 @@
     });
   }
 
-  async function makeZip(entries) {
-    // Build ZIP records with typed-array writes; spreading image bytes into an
-    // array literal can exceed JavaScript's argument limit for large PNGs.
-    if (entries.length > 65535) throw new Error('Too many files for a standard ZIP archive.');
-    const localParts = [], centralParts = [];
-    let offset = 0;
-    const now = new Date();
-    const dosTime = ((now.getHours() & 31) << 11) | ((now.getMinutes() & 63) << 5) | (Math.floor(now.getSeconds() / 2) & 31);
-    const dosDate = (((Math.max(1980, now.getFullYear()) - 1980) & 127) << 9) | (((now.getMonth() + 1) & 15) << 5) | (now.getDate() & 31);
-    for (const entry of entries) {
-      const name = new TextEncoder().encode(entry.name);
-      const data = new Uint8Array(await entry.blob.arrayBuffer());
-      if (name.length > 65535 || data.length > 0xffffffff || offset > 0xffffffff) throw new Error('A file is too large for a standard ZIP archive.');
-      const crc = crc32(data);
-      const local = new Uint8Array(30 + name.length + data.length);
-      const localView = new DataView(local.buffer);
-      writeZipFields(localView, [
-        [0x04034b50,4],[20,2],[0x0800,2],[0,2],[dosTime,2],[dosDate,2],
-        [crc,4],[data.length,4],[data.length,4],[name.length,2],[0,2]
-      ]);
-      local.set(name, 30);
-      local.set(data, 30 + name.length);
-      localParts.push(local);
-
-      const central = new Uint8Array(46 + name.length);
-      const centralView = new DataView(central.buffer);
-      writeZipFields(centralView, [
-        [0x02014b50,4],[20,2],[20,2],[0x0800,2],[0,2],[dosTime,2],[dosDate,2],
-        [crc,4],[data.length,4],[data.length,4],[name.length,2],[0,2],[0,2],
-        [0,2],[0,2],[0,4],[offset,4]
-      ]);
-      central.set(name, 46);
-      centralParts.push(central);
-      offset += local.length;
-    }
-    const centralSize = centralParts.reduce((sum, part) => sum + part.length, 0);
-    if (offset + centralSize > 0xffffffff) throw new Error('The ZIP archive is too large for the standard ZIP format.');
-    const end = new Uint8Array(22);
-    writeZipFields(new DataView(end.buffer), [
-      [0x06054b50,4],[0,2],[0,2],[entries.length,2],[entries.length,2],
-      [centralSize,4],[offset,4],[0,2]
-    ]);
-    return new Blob([...localParts, ...centralParts, end], { type: 'application/zip' });
-  }
+  async function makeZip(entries, onProgress) { return window.__makeZip(entries, onProgress); }
 
   function downloadBlob(blob, name) {
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url; link.download = name; document.body.appendChild(link); link.click(); link.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 12000);
+    setTimeout(() => URL.revokeObjectURL(url), 180000);
   }
 
   function safeFilePart(value) {
@@ -918,7 +876,14 @@
           done++;
           setStatus(`جارٍ تجهيز التصميم ${done} من ${totalTasks}...`);
           const markup = fittedMarkup(pages[pageIndex], pageIndex, pages.length, styleId);
-          const blob = await renderBlobForMarkup(markup, 'png');
+          let blob = null;
+          for (let attempt = 1; attempt <= 3 && !blob; attempt++) {
+            try { blob = await Promise.race([renderBlobForMarkup(markup, 'png'), new Promise((_, rej) => setTimeout(() => rej(new Error('timeout')), 90000))]); } catch (e) { blob = null; }
+            if (blob && !(blob.size > 0)) blob = null;
+            if (!blob) { setStatus(`إعادة محاولة التصميم ${done} من ${totalTasks}...`); await new Promise(r => setTimeout(r, 1200 * attempt)); }
+          }
+          if (!blob) throw new Error('render failed for style ' + styleId);
+          await new Promise(r => setTimeout(r, 250));
           styleEntries.push({ name: `page-${String(pageIndex + 1).padStart(2, '0')}.png`, blob });
         }
         const label = `${String(ORDER.indexOf(styleId) + 1).padStart(2, '0')}-${safeFilePart(DESIGN_NAMES[styleId])}`;
@@ -1599,6 +1564,23 @@
   // Keep preview dimensions responsive without scaling the export source.
   if ('ResizeObserver' in window) new ResizeObserver(adjustPreviewScales).observe(stage);
   else window.addEventListener('resize', adjustPreviewScales);
+
+  window.__ann = {
+    get state() { return state; },
+    setState(next) { state = { ...blankState(), ...next }; activeSelection = null; persist(); renderAllControls(); },
+    patch(obj) { Object.assign(state, obj); persist(); renderAllControls(); },
+    render: renderAllControls, preview: renderPreview, persist, setStatus, nextId,
+    ids: () => designOrder(),
+    setStyle(id) { state.style = id; persist(); renderPreview(); },
+    async renderPages(kind) {
+      await ensureOfflineAssets(); await waitForFonts();
+      const pages = paginateRows(); const out = [];
+      for (let i = 0; i < pages.length; i++) out.push(await renderBlobForMarkup(fittedMarkup(pages[i], i, pages.length, state.style), kind));
+      return out;
+    },
+    fileBase() { return `${safeFilePart(state.topicEnabled && state.topic ? state.topic : 'إعلان-كلية-التجارة')}-${DESIGN_NAMES[state.style]}`; },
+    download: downloadBlob
+  };
 
   loadSaved();
   renderAllControls();

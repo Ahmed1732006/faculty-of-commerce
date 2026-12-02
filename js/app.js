@@ -524,12 +524,23 @@ async function exportPoster(kind,key,quiet,design,asBlob){
 }
 async function exportAll(){
  const btns=[document.getElementById('downloadPng'),document.getElementById('downloadJpg'),document.getElementById('downloadAll')].filter(Boolean);btns.forEach(b=>b.disabled=true);
- statusEl.classList.remove('error');let ok=0;const entries=[];const order=designOrder(),N=order.length;
- try{for(const d of order){statusEl.textContent=`جارٍ تجهيز التصميم ${DNUM[d]} من ${N} (${DESIGN_INFO[d].name})…`;const blob=await exportPoster('png','sq',true,d,true);if(blob){ok++;entries.push({name:`${String(DNUM[d]).padStart(2,'0')}-${DESIGN_INFO[d].name}.png`,blob})}await new Promise(r=>setTimeout(r,900))}
-  if(entries.length){statusEl.textContent='جارٍ تجميع الصور في ملف ZIP…';const zip=await window.__makeZip(entries);const url=URL.createObjectURL(zip);const a=document.createElement('a');a.href=url;a.download=`كل-التصميمات-${entries.length}-تصميم.zip`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),12000)}}
+ statusEl.classList.remove('error');let ok=0;const entries=[];const failed=[];const order=designOrder(),N=order.length;
+ const withTimeout=(p,ms)=>Promise.race([p,new Promise((_,rej)=>setTimeout(()=>rej(new Error('timeout')),ms))]);
+ try{for(let i=0;i<order.length;i++){const d=order[i];
+   let blob=null;
+   for(let attempt=1;attempt<=3&&!blob;attempt++){
+    statusEl.textContent=`جارٍ تجهيز التصميم ${DNUM[d]} من ${N} (${DESIGN_INFO[d].name})${attempt>1?` · محاولة ${attempt}`:''}…`;
+    try{blob=await withTimeout(exportPoster('png','sq',true,d,true),90000)}catch(e){blob=null}
+    if(blob&&!(blob.size>0))blob=null;
+    if(!blob)await new Promise(r=>setTimeout(r,1200*attempt));
+   }
+   if(blob){ok++;entries.push({name:`${String(DNUM[d]).padStart(2,'0')}-${DESIGN_INFO[d].name}.png`,blob})}else failed.push(DNUM[d]);
+   await new Promise(r=>setTimeout(r,350));
+  }
+  if(entries.length){statusEl.textContent='جارٍ تجميع الصور في ملف ZIP…';const zip=await window.__makeZip(entries,(k,n)=>{statusEl.textContent=`جارٍ تجميع ملف ZIP… ${k} من ${n}`});const url=URL.createObjectURL(zip);const a=document.createElement('a');a.href=url;a.download=`كل-التصميمات-${entries.length}-تصميم.zip`;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(url),180000);window.__lastZip={count:entries.length,size:zip.size,failed:failed.slice()}}}
  catch(err){console.error(err);statusEl.textContent='تعذّر تجميع ملف ZIP. جرّب مرة أخرى.';statusEl.classList.add('error');btns.forEach(b=>b.disabled=false);return}
  finally{btns.forEach(b=>b.disabled=false)}
- if(ok===N)statusEl.textContent=`تم تنزيل ${N} تصميمًا داخل ملف ZIP واحد (2400 × 2400).`;else{statusEl.textContent=`تم تجهيز ${ok} من ${N} تصميمًا داخل ملف ZIP. جرّب مرة أخرى للباقي.`;statusEl.classList.add('error')}
+ if(ok===N)statusEl.textContent=`تم تنزيل ${N} تصميمًا داخل ملف ZIP واحد (2400 × 2400).`;else{statusEl.textContent=`تم تجهيز ${ok} من ${N} تصميمًا داخل ملف ZIP. التصميمات التي لم تكتمل: ${failed.join('، ')}. جرّب مرة أخرى للباقي.`;statusEl.classList.add('error')}
 }
 document.getElementById('downloadAll').addEventListener('click',exportAll);
 document.getElementById('downloadPng').addEventListener('click',()=>exportPoster('png'));

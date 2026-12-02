@@ -1,0 +1,6 @@
+.poster .ex-stamp{position:absolute;left:50%;top:47%;z-index:45;transform:translate(-50%,-50%) rotate(-13deg);font-family:Cairo,sans-serif;font-weight:900;line-height:1;color:var(--sc);background:rgba(255,255,255,.93);border:14px double var(--sc);border-radius:26px;padding:12px 50px 20px;white-space:nowrap;box-shadow:0 16px 40px rgba(0,0,0,.4);letter-spacing:.02em}
+.poster mark.kw{background:#ffd23f;color:#1a1200;border-radius:.16em;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.hl-box{display:flex;flex-wrap:wrap;gap:8px;margin:-4px 0 12px;align-items:center}
+.hl-lab{flex:1 0 100%;font-size:13px;opacity:.75}
+.hl-chip{border:1px solid rgba(224,189,112,.45);background:rgba(255,255,255,.06);color:inherit;border-radius:999px;padding:6px 14px;font:inherit;font-size:14px;cursor:pointer}
+.hl-chip.is-on{background:#ffd23f;color:#1a1200;border-color:#ffd23f;font-weight:800}
